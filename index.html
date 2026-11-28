@@ -1,709 +1,304 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Andrea Ayahuasca — Análisis de audiencia TikTok y estrategia de lanzamiento | Founder Hub</title>
-  <meta name="description" content="Informe de Founder Hub: qué pide la audiencia de Andrea Ayahuasca en TikTok (28 oct–27 nov 2026) y el orden de lanzamiento de sus talleres grabados.">
-  <meta name="author" content="Founder Hub">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #05010a;
-      --bg-2: #0a0514;
-      --card: #0d0818;
-      --ink: #fafafa;
-      --muted: #a1a1aa;
-      --line: rgba(255,255,255,.10);
-      --line-soft: rgba(255,255,255,.06);
-      --primary: #8b5af6;
-      --primary-2: hsl(258 90% 66%);
-      --primary-fg: #fff;
-      --primary-soft: rgba(139,90,246,.14);
-      --primary-border: rgba(139,90,246,.35);
-      --accent: #2563eb;
-      --radius: .5rem;
-      --serif: "Playfair Display", Georgia, serif;
-      --sans: Inter, system-ui, -apple-system, sans-serif;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 1.025rem;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--primary); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .logo-mark {
-      width: 2rem; height: 2rem; border-radius: .35rem;
-      background: var(--primary);
-      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-    }
-    .logo-mark svg { width: 1.15rem; height: 1.15rem; color: #fff; display: block; }
-    .wordmark { font-family: var(--serif); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.03em; color: #fff; }
-    header.nav {
-      position: sticky; top: 0; z-index: 20;
-      height: 5rem;
-      display: flex; align-items: center;
-      background: rgba(5,1,10,.78);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--line-soft);
-    }
-    header.nav .inner {
-      width: min(72rem, 100%);
-      margin: 0 auto;
-      padding: 0 1.25rem;
-      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-    }
-    .brand { display: flex; align-items: center; gap: .5rem; color: inherit; text-decoration: none; }
-    .brand:hover { text-decoration: none; opacity: .85; }
-    .nav-meta { color: var(--muted); font-size: .8rem; letter-spacing: .04em; }
-    .hero {
-      background:
-        radial-gradient(900px 420px at 80% -10%, rgba(139,90,246,.22), transparent 60%),
-        radial-gradient(600px 280px at 0% 80%, rgba(37,99,235,.12), transparent 55%),
-        var(--bg);
-      padding: 2.6rem 1.25rem 2.2rem;
-      border-bottom: 1px solid var(--line-soft);
-    }
-    .hero .inner, main, footer .inner { width: min(72rem, 100%); margin: 0 auto; }
-    .kicker {
-      display: inline-flex; align-items: center; gap: .5rem;
-      color: var(--primary); font-size: .78rem; font-weight: 600;
-      letter-spacing: .12em; text-transform: uppercase;
-      margin-bottom: 1rem;
-    }
-    h1 {
-      font-family: var(--serif); font-weight: 700;
-      font-size: clamp(1.85rem, 5.4vw, 3.15rem);
-      line-height: 1.12; letter-spacing: -0.03em;
-      margin: 0 0 .9rem; max-width: 20ch;
-    }
-    .lede { font-size: 1.12rem; color: #d4d4d8; max-width: 44rem; margin: 0 0 1rem; }
-    .date { color: var(--muted); font-size: .92rem; margin: 0; }
-    .kpis {
-      display: grid; grid-template-columns: 1fr 1fr; gap: .75rem;
-      margin: 2rem 0 0;
-    }
-    .kpi {
-      background: var(--bg-2);
-      border: 1px solid var(--line);
-      border-radius: .85rem;
-      padding: 1.05rem 1.1rem 1rem;
-    }
-    .kpi b {
-      display: block; font-family: var(--serif); font-weight: 700;
-      font-size: clamp(1.7rem, 4vw, 2.15rem); letter-spacing: -0.03em; line-height: 1;
-      color: #fff;
-    }
-    .kpi span { display: block; color: var(--muted); font-size: .82rem; margin-top: .4rem; }
-    nav.toc {
-      display: flex; flex-wrap: wrap; gap: .35rem 1.1rem;
-      padding: 1rem 0 0;
-    }
-    nav.toc a { color: #a1a1aa; font-size: .82rem; }
-    nav.toc a:hover { color: #fff; text-decoration: none; }
-    main { padding: 0 1.25rem 4.5rem; }
-    section { padding-top: 3rem; }
-    h2 {
-      font-family: var(--serif); font-weight: 700;
-      font-size: clamp(1.45rem, 3vw, 2rem);
-      letter-spacing: -0.03em; margin: 0 0 1rem;
-    }
-    h3 {
-      font-family: var(--serif); font-weight: 700;
-      font-size: 1.15rem; letter-spacing: -0.02em; margin: 0 0 .45rem;
-    }
-    p { margin: 0 0 1rem; }
-    .note { color: var(--muted); font-size: .92rem; }
-    .callout {
-      background: var(--primary-soft);
-      border: 1px solid var(--primary-border);
-      border-radius: .85rem;
-      padding: 1.05rem 1.15rem;
-      margin: 1.1rem 0 1.3rem;
-    }
-    .callout strong { color: var(--primary); }
-    ul, ol { margin: 0 0 1rem; padding-left: 1.2rem; }
-    li { margin: 0 0 .4rem; }
-    .bars { display: flex; flex-direction: column; gap: .7rem; margin: 1.2rem 0 1.4rem; }
-    .bar-row { display: grid; grid-template-columns: 1fr; gap: .3rem; }
-    .bar-label { display: flex; justify-content: space-between; gap: 1rem; font-size: .88rem; }
-    .bar-label span { color: var(--muted); }
-    .bar-label b { font-weight: 600; color: #fff; }
-    .bar-track {
-      height: .7rem; border-radius: 999px;
-      background: rgba(255,255,255,.06);
-      overflow: hidden;
-    }
-    .bar-fill {
-      height: 100%; border-radius: 999px;
-      background: linear-gradient(90deg, #6d3aef, var(--primary));
-      min-width: .4rem;
-    }
-    .comments {
-      display: grid; gap: .85rem;
-      margin: 1.1rem 0 1.3rem;
-    }
-    .tk {
-      background: #12121a;
-      border: 1px solid var(--line);
-      border-radius: 1rem;
-      padding: .9rem 1rem .85rem;
-    }
-    .tk-top { display: flex; align-items: flex-start; gap: .7rem; }
-    .avatar {
-      width: 2.35rem; height: 2.35rem; border-radius: 50%; flex-shrink: 0;
-      background: #2a2150;
-      display: flex; align-items: center; justify-content: center;
-      color: #c4b5fd;
-    }
-    .avatar svg { width: 1.2rem; height: 1.2rem; }
-    .tk-who { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .55rem; }
-    .tk-who b { font-size: .92rem; font-weight: 600; }
-    .tk-who .time { color: #71717a; font-size: .78rem; }
-    .tk p { margin: .15rem 0 0; font-size: .95rem; color: #e4e4e7; }
-    .tk-foot {
-      display: flex; align-items: center; gap: 1rem;
-      margin-top: .55rem; color: #71717a; font-size: .78rem;
-    }
-    .tk-foot svg { width: .95rem; height: .95rem; vertical-align: -2px; }
-    .table-wrap {
-      overflow-x: auto; -webkit-overflow-scrolling: touch;
-      margin: 1rem 0 1.3rem;
-      border: 1px solid var(--line);
-      border-radius: .85rem;
-      background: var(--card);
-    }
-    table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 38rem; }
-    th, td { text-align: left; vertical-align: top; padding: .8rem .9rem; border-bottom: 1px solid var(--line-soft); }
-    th {
-      font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
-      color: var(--muted); font-weight: 600; background: rgba(255,255,255,.03);
-      white-space: nowrap;
-    }
-    tr:last-child td { border-bottom: 0; }
-    .prio {
-      display: inline-block; font-size: .7rem; font-weight: 600;
-      letter-spacing: .04em; text-transform: uppercase;
-      padding: .15rem .45rem; border-radius: 999px;
-      background: rgba(255,255,255,.06); color: var(--muted); white-space: nowrap;
-    }
-    .prio.alta { background: var(--primary-soft); color: #c4b5fd; }
-    .prio.media { background: rgba(37,99,235,.15); color: #93c5fd; }
-    .prio.baja { background: rgba(255,255,255,.06); color: #a1a1aa; }
-    .funnel { display: grid; gap: .75rem; margin: 1.1rem 0 1.3rem; }
-    .tier {
-      background: var(--bg-2); border: 1px solid var(--line);
-      border-radius: .85rem; padding: 1.05rem 1.1rem;
-    }
-    .tier .label {
-      font-size: .7rem; letter-spacing: .1em; text-transform: uppercase;
-      color: var(--primary); font-weight: 600; margin: 0 0 .3rem;
-    }
-    .tier h3 { margin: 0 0 .35rem; }
-    .tier p { margin: 0; color: #d4d4d8; font-size: .95rem; }
-    .order { counter-reset: paso; list-style: none; padding: 0; margin: 1rem 0 1.3rem; }
-    .order li {
-      display: grid; grid-template-columns: 2.2rem 1fr; gap: .85rem;
-      margin: 0 0 1rem; padding: 0;
-    }
-    .order li::before {
-      counter-increment: paso; content: counter(paso);
-      width: 2.2rem; height: 2.2rem; border-radius: .5rem;
-      background: var(--primary); color: #fff;
-      font-family: var(--serif); font-weight: 700;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .order h3 { margin: .1rem 0 .25rem; }
-    .theme {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: .85rem; padding: 1.05rem 1.1rem; margin: 0 0 .85rem;
-    }
-    .theme .meta { color: var(--muted); font-size: .86rem; margin-bottom: .45rem; }
-    form.obs {
-      background: var(--bg-2); border: 1px solid var(--line);
-      border-radius: 1rem; padding: 1.2rem 1.15rem 1.3rem;
-    }
-    label { display: block; font-size: .82rem; font-weight: 600; margin: 0 0 .3rem; }
-    input[type="text"], input[type="email"], textarea {
-      width: 100%; margin: 0 0 1rem; padding: .7rem .8rem;
-      background: #05010a; color: #fff;
-      border: 1px solid var(--line); border-radius: var(--radius);
-      font-family: inherit; font-size: 1rem;
-    }
-    input:focus, textarea:focus {
-      outline: 2px solid var(--primary); outline-offset: 1px; border-color: var(--primary);
-    }
-    textarea { min-height: 8rem; resize: vertical; }
-    button[type="submit"] {
-      appearance: none; border: 0; cursor: pointer;
-      background: var(--primary); color: #fff;
-      font-family: inherit; font-weight: 600; font-size: .95rem;
-      padding: .75rem 1.15rem; border-radius: var(--radius);
-    }
-    button[type="submit"]:hover { filter: brightness(1.08); }
-    .honeypot { position: absolute; left: -9999px; opacity: 0; height: 0; }
-    footer {
-      border-top: 1px solid var(--line-soft);
-      padding: 1.6rem 1.25rem 2.4rem;
-      color: var(--muted); font-size: .86rem;
-    }
-    footer .brand { margin-bottom: .85rem; }
-    @media (min-width: 720px) {
-      .hero, main, footer { padding-left: 1.75rem; padding-right: 1.75rem; }
-      header.nav .inner { padding: 0 1.75rem; }
-      .kpis { grid-template-columns: repeat(4, 1fr); }
-      .comments { grid-template-columns: 1fr 1fr; }
-      .funnel { grid-template-columns: 1fr 1fr 1fr; }
-    }
-    @media print {
-      header.nav { position: static; background: #fff; }
-      body, .hero, .kpi, .theme, .tk, .tier, form.obs { background: #fff; color: #111; }
-      .wordmark, h1, h2, h3, .kpi b { color: #111; }
-    }
-  </style>
-</head>
-<body>
-  <header class="nav">
-    <div class="inner">
-      <a class="brand" href="#top" id="top">
-        <span class="logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 3C12 3 7.5 7.5 7.5 14C7.5 16 9 18.5 9 18.5L10.5 21H13.5L15 18.5C15 18.5 16.5 16 16.5 14C16.5 7.5 12 3 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M12 13.5V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M9.5 11H7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M16.5 11H14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M7.5 14C5.5 15 4 17 4 17L9 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M16.5 14C18.5 15 20 17 20 17L15 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        <span class="wordmark">Founder Hub</span>
-      </a>
-      <span class="nav-meta">Investigación de audiencia</span>
-    </div>
-  </header>
-
-  <div class="hero">
-    <div class="inner">
-      <p class="kicker">Informe de mercado</p>
-      <h1>Andrea Ayahuasca — Análisis de audiencia TikTok y estrategia de lanzamiento</h1>
-      <p class="lede">No se promociona el curso por su título. Se habla de lo que la audiencia ya pide —el dolor, la pregunta, el gancho— y el taller grabado es el vehículo que responde.</p>
-      <p class="date">Founder Hub · 27 de noviembre de 2026 · hora de Lima (UTC−5)</p>
-      <div class="kpis" aria-label="Métricas destacadas">
-        <div class="kpi"><b>53</b><span>Videos analizados (últimos 30 días)</span></div>
-        <div class="kpi"><b>3.370</b><span>Videos totales en el perfil</span></div>
-        <div class="kpi"><b>592</b><span>Comentarios revisados</span></div>
-        <div class="kpi"><b>16</b><span>Videos leídos a fondo</span></div>
-      </div>
-      <nav class="toc" aria-label="Contenido">
-        <a href="#metodologia">Metodología</a>
-        <a href="#hallazgos">Hallazgos</a>
-        <a href="#grafica">Top 10 en gráfica</a>
-        <a href="#comentarios">Comentarios</a>
-        <a href="#lanzamiento">Orden de lanzamiento</a>
-        <a href="#talleres">Los 9 talleres</a>
-        <a href="#temas">Detalle de temas</a>
-        <a href="#observaciones">Observaciones del cliente</a>
-      </nav>
-    </div>
-  </div>
-
-  <main>
-    <section id="metodologia">
-      <h2>Metodología</h2>
-      <p>El análisis se limita de forma exclusiva a videos publicados en los últimos 30 días: del 28 de octubre al 27 de noviembre de 2026. No se usa ni se muestra contenido anterior. De los 3.370 videos del perfil, 53 caen en esa ventana. Se midieron vistas, «me gusta», comentarios, compartidos y guardados. El engagement se calcula como (me gusta + comentarios + compartidos + guardados) / vistas. Los 16 videos con más tracción se leyeron a fondo a partir de 592 comentarios, clasificados por tema.</p>
-      <p class="note">Límites: 43 de los 53 videos no tienen caption y no hay transcripción de audio, así que el tema de varias piezas se infiere de los comentarios. La clasificación es aproximada. No se incluyen lives. Las citas son anónimas: no se publican nombres ni usuarios de seguidores, ni enlaces a videos.</p>
-    </section>
-
-    <section id="hallazgos">
-      <h2>Hallazgos</h2>
-      <div class="callout">
-        <strong>Tema estrella:</strong> «la niña buena y la herencia de mamá y papá», con variaciones que ya aparecen en la conversación: poner límites, dejar de complacer y reconciliarse —o no— con la figura materna, sin forzar el perdón. El mensaje de apertura no es el nombre del taller; es esa pregunta.
-      </div>
-      <p>El video más visto del mes trata de honrar a papá y mamá. Se publicó el 8 de noviembre, dura 5 minutos 28 segundos y no lleva caption. Cifras públicas: 75,4 mil vistas; 224 comentarios en total, de los cuales 117 pertenecen al debate de honrar y perdonar (sin reconciliarse a la fuerza); 616 guardados; 370 compartidos; 2.646 «me gusta»; engagement del 5,1%.</p>
-      <p>En paralelo, un video de 55 segundos del 11 de noviembre, con el caption «Modificar tu identidad es la salida», llegó a 36,8 mil vistas y un engagement del 7,0%. Ahí la audiencia se identifica con dejar de ser «la niña buena», pedir equilibrio entre dar y recibir, y preguntar cómo se hace.</p>
-      <p>La demanda de acceso presencial es la más numerosa en comentarios: entre 198 y 235 de los 592 leídos (198 piden información, precio o inscripción a retiros, eventos y constelaciones; 37 preguntan dónde, cuándo y en qué ciudad, o si es presencial o virtual). Esa demanda no la cubre un taller grabado: apunta a Magnética, a una lista de espera por ciudad y a la conferencia del 23 de enero. La señal de compra de bajo ticket aparece en la promo 2×39 del 24 de noviembre, con 36 comentarios pidiendo el pack o preguntando dónde se paga.</p>
-    </section>
-
-    <section id="grafica">
-      <h2>Top 10 de temas que pide la audiencia</h2>
-      <p>Número de comentarios, sobre 592 leídos en los 16 videos top. El volumen no es lo único que importa: el tema de honrar a los padres concentra el mayor alcance, y el de identidad tiene el mejor engagement entre las piezas de contenido (no promo).</p>
-      <div class="bars" role="img" aria-label="Gráfica de barras del top 10 de temas por número de comentarios">
-        <div class="bar-row"><div class="bar-label"><b>Info, precio e inscripción a eventos</b><span>198</span></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Perdón y honrar a papá y mamá</b><span>117</span></div><div class="bar-track"><div class="bar-fill" style="width:59%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Dónde, cuándo y en mi ciudad</b><span>37</span></div><div class="bar-track"><div class="bar-fill" style="width:19%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Promo 2×39: quiero y dónde se paga</b><span>36</span></div><div class="bar-track"><div class="bar-fill" style="width:18%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Consultas sobre ceremonias y plantas</b><span>16</span></div><div class="bar-track"><div class="bar-fill" style="width:8%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Identidad: dejar de ser la niña buena</b><span>15</span></div><div class="bar-track"><div class="bar-fill" style="width:8%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Propósito, referentes y expansión</b><span>4</span></div><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Conferencia del 23 de enero y Magnética</b><span>4</span></div><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>¿Aplica a hombres?</b><span>3</span></div><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><b>Testimonios y prueba social</b><span>2</span></div><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div></div>
-      </div>
-    </section>
-
-    <section id="comentarios">
-      <h2>Lo que escribe la audiencia</h2>
-      <p>Recreaciones anónimas del tono de los comentarios, a partir de citas textuales. El gancho de cada video debería sonar como estas frases, no como el título del curso.</p>
-      <div class="comments">
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en el video de honrar a papá y mamá</span></div>
-              <p>HONRAR A TU PADRE Y A TU MADRE, AHI ENCIERRA TODO. AMAR, PERDONAR, NO JUZGAR ETC.</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 70</span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo debate</span></div>
-              <p>¿ COMO PUEDO HONRAR SI NO PERDONO ?</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#1e3a32;color:#6ee7b7"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo debate</span></div>
-              <p>Perdonar siempre. No confundir perdonar con reconciliarte. Puede tomar tiempo, es un proceso dependiendo del daño.</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 14</span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#3b1d3a;color:#f0abfc"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en «Modificar tu identidad es la salida»</span></div>
-              <p>Decretado...dejaré de ser la dulce y buena gente que soporto de todo.</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 37</span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo video de identidad</span></div>
-              <p>cómo se puede dejar de ser la niña buena?</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo video de identidad</span></div>
-              <p>Encontrar el equilibrio entre dar y recibir.</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 23</span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#3a2a12;color:#fcd34d"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en una promo de evento</span></div>
-              <p>ME PODRIAS INDICAR LOS PRECIOS</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 2</span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en una promo de evento</span></div>
-              <p>Cuando en Abancay</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#1e3a32;color:#6ee7b7"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en la promo de talleres 2×39</span></div>
-              <p>quiero 2 x 39</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#3b1d3a;color:#f0abfc"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en la promo de talleres 2×39</span></div>
-              <p>A donde hay que pagar</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">en el anuncio de la conferencia</span></div>
-              <p>Felicidades Andrea, donde será la conferencia el 23 de enero ?</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
-        </article>
-        <article class="tk">
-          <div class="tk-top">
-            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <div>
-              <div class="tk-who"><b>Seguidora</b><span class="time">testimonio de un taller</span></div>
-              <p>Recomendadisimo!!!!! Yo ya lo llevé y wow con toda la estructura que trabajé a partir de alli me está transformando la vida!!!!!</p>
-            </div>
-          </div>
-          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 6</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="lanzamiento">
-      <h2>Orden de lanzamiento recomendado</h2>
-      <p>El hook sale del dolor que ya está en los comentarios. El curso es el vehículo, no el titular. El bundle 2×39, que ya genera «quiero» y «dónde se paga», es la oferta de entrada.</p>
-      <ol class="order">
-        <li>
-          <div>
-            <h3>ADN de mamá</h3>
-            <p>Se lanza primero. El mensaje no es el título del taller; es «¿cómo honro a mi mamá si no la perdono?» y «honrar sin reconciliarte a la fuerza». Es el video de mayor alcance del mes (75,4 mil vistas, 117 comentarios en ese debate).</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>Autoconcepto y autosabotaje</h3>
-            <p>Segundo paso, en bundle 2×39 con el anterior. El mensaje es «dejar de ser la niña buena», poner límites y dejar de complacer. El video «Modificar tu identidad es la salida» tuvo 36,8 mil vistas y un engagement del 7,0%.</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>YO MANIFIESTO</h3>
-            <p>Tercer taller de la secuencia de identidad: sostener el cambio, no solo desearlo. Se apoya en comentarios del tipo «Decretado… dejaré de ser la dulce y buena gente». No se promociona como un título abstracto de manifestación; se promociona como la estructura interna que sostiene el nuevo yo.</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>El resto, según lo que pide la audiencia</h3>
-            <p>Después: El precio que me quieran (límites, dar y recibir); De la intención a la acción (propósito, referentes y la conferencia del 23 de enero); y, más adelante o solo como contenido, Dinero y yo, El dolor mi maestro (a validar), Energía femenina y masculina y La frecuencia de la coherencia, que casi no aparecen en los comentarios de este mes.</p>
-          </div>
-        </li>
-      </ol>
-      <div class="funnel">
-        <div class="tier">
-          <p class="label">Bajo</p>
-          <h3>Talleres grabados</h3>
-          <p>ADN de mamá a S/39 como primera compra. Luego Autoconcepto y autosabotaje y YO MANIFIESTO en el bundle 2×39. Landing más área de miembros.</p>
-        </div>
-        <div class="tier">
-          <p class="label">Medio</p>
-          <h3>Área de miembros</h3>
-          <p>Los 9 talleres, comunidad y una sesión en vivo al mes, para quien ya entró por el pack.</p>
-        </div>
-        <div class="tier">
-          <p class="label">Alto</p>
-          <h3>Magnética y conferencia</h3>
-          <p>Lista de espera para Magnética y para la conferencia del 23 de enero, alimentada desde TikTok y desde los talleres. El precio de Magnética queda por confirmar con Andrea.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="talleres">
-      <h2>Los 9 talleres frente a la demanda de TikTok</h2>
-      <p>Comparación de los talleres del correo «TALLERES ILUMINA 2026» con lo que pidió y conversó la audiencia en los últimos 30 días.</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Taller</th>
-              <th>Qué pedir en el hook (no el título)</th>
-              <th>Evidencia en el mes</th>
-              <th>Prioridad</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>ADN de mamá</td>
-              <td>Honrar a la madre y al padre sin forzar el perdón; el vínculo interno frente a la relación.</td>
-              <td>Video más visto del mes (75,4 mil vistas; 117 comentarios de ese debate).</td>
-              <td><span class="prio alta">1. Primero</span></td>
-            </tr>
-            <tr>
-              <td>Autoconcepto y autosabotaje</td>
-              <td>Dejar de ser «la niña buena», poner límites, dejar de complacer.</td>
-              <td>«Modificar tu identidad es la salida» (36,8 mil vistas, 7,0% de engagement) y chica mala frente a chica buena (20 mil vistas, 8,3%).</td>
-              <td><span class="prio alta">2. Bundle 2×39</span></td>
-            </tr>
-            <tr>
-              <td>YO MANIFIESTO</td>
-              <td>Sostener la nueva identidad; «decretado» como decisión, no como ritual.</td>
-              <td>Comentarios de identificación en los videos de identidad.</td>
-              <td><span class="prio alta">3. Siguiente</span></td>
-            </tr>
-            <tr>
-              <td>El precio que me quieran</td>
-              <td>Equilibrio entre dar y recibir; dejar de rebajarse.</td>
-              <td>Aparece de forma indirecta. No hay un video del mes que lo nombre.</td>
-              <td><span class="prio media">4. Complemento</span></td>
-            </tr>
-            <tr>
-              <td>De la intención a la acción</td>
-              <td>Propósito, referentes, «mi lugar de expansión», el primer paso en 24 horas.</td>
-              <td>Pocos comentarios (4); el anuncio de la conferencia del 23 de enero tuvo 7,2 mil vistas y 8,8% de engagement.</td>
-              <td><span class="prio media">5. Alternativo</span></td>
-            </tr>
-            <tr>
-              <td>Dinero y yo</td>
-              <td>La historia interna con el dinero (útil para clips de autoridad, no como apertura).</td>
-              <td>Casi no aparece en los 592 comentarios de este mes.</td>
-              <td><span class="prio baja">Más adelante</span></td>
-            </tr>
-            <tr>
-              <td>El dolor mi maestro</td>
-              <td>Soltar el sufrimiento (hipótesis; hay que validar el tema con un caption claro).</td>
-              <td>Video del 4 de noviembre, sin caption: 23,5 mil vistas y 19,2% de engagement, el más alto del mes. El tema se infiere.</td>
-              <td><span class="prio baja">Validar antes</span></td>
-            </tr>
-            <tr>
-              <td>Energía femenina y masculina</td>
-              <td>No hay un dolor claro en comentarios; solo preguntan si aplica a hombres.</td>
-              <td>Tres comentarios del tipo «¿aplica a hombres también?».</td>
-              <td><span class="prio baja">No liderar</span></td>
-            </tr>
-            <tr>
-              <td>La frecuencia de la coherencia</td>
-              <td>Sin demanda visible en esta ventana.</td>
-              <td>Sin evidencia en los comentarios del mes.</td>
-              <td><span class="prio baja">Más adelante</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="temas">
-      <h2>Detalle del top 10, con origen de cada tema</h2>
-      <p>Los videos se describen por título o descripción. No se incluyen enlaces.</p>
-
-      <article class="theme">
-        <h3>1. Información, precio e inscripción a eventos</h3>
-        <p class="meta">198 comentarios · Prioridad alta · No encaja con un taller grabado; sí con Magnética, retiros y lista de espera</p>
-        <p>Citas: «ME PODRIAS INDICAR LOS PRECIOS» · «cómo me inscribo?» · «recién veo este video, me anoto para febrero.»</p>
-        <p class="note">Origen: publicación del 9 de noviembre (unos 2 minutos, sin caption, 24,4 mil vistas) sobre un evento o constelaciones; publicación del 17 de noviembre (unos 3 minutos 40 segundos, sin caption, 49,4 mil vistas) de retiro o ceremonia, la de más compartidos del mes (615); publicación del 14 de noviembre (unos 2 minutos, sin caption, 9,1 mil vistas), otra promo de evento.</p>
-      </article>
-      <article class="theme">
-        <h3>2. Perdón y honrar a papá y mamá, sin reconciliarte a la fuerza</h3>
-        <p class="meta">117 comentarios · Prioridad alta · Vehículo: ADN de mamá</p>
-        <p>Citas: «HONRAR A TU PADRE Y A TU MADRE, AHI ENCIERRA TODO» · «¿ COMO PUEDO HONRAR SI NO PERDONO ?» · «No confundir perdonar con reconciliarte.»</p>
-        <p class="note">Origen: pieza del 8 de noviembre sobre honrar a padre y madre (el debate de los «7 mandamientos»), 5 minutos 28 segundos, sin caption; 75,4 mil vistas, 224 comentarios en total y 616 guardados. Conviene validar el tema con tres o cuatro videos nuevos antes de invertir en anuncios: hoy la evidencia sale de una sola pieza.</p>
-      </article>
-      <article class="theme">
-        <h3>3. Dónde, cuándo y en mi ciudad</h3>
-        <p class="meta">37 comentarios · Prioridad media · Eventos itinerantes o transmisión en vivo</p>
-        <p>Citas: «Cuando en Abancay» · «es presencial o virtual» · «el domingo 06 son las elecciones regionales en Arequipa»</p>
-        <p class="note">Origen: las mismas promociones de evento del 17 y el 9 de noviembre, con menciones a Cusco, Tacna y Chiclayo en otras piezas del mes.</p>
-      </article>
-      <article class="theme">
-        <h3>4. Promo 2×39: quiero y dónde se paga</h3>
-        <p class="meta">36 comentarios · Prioridad media · Vehículo: los talleres grabados a S/39</p>
-        <p>Citas: «quiero 2 x 39» · «A donde hay que pagar»</p>
-        <p class="note">Origen: promoción del 24 de noviembre de talleres virtuales 2×39, unos 3 minutos, sin caption; 4,2 mil vistas, 38 comentarios y 9,0% de engagement. Es la señal más clara de compra de bajo ticket por comentario.</p>
-      </article>
-      <article class="theme">
-        <h3>5. Consultas sobre ceremonias y plantas</h3>
-        <p class="meta">16 comentarios · Prioridad baja para el lanzamiento de cursos · Marca aparte</p>
-        <p>Una parte de la audiencia escribe para preguntar por ceremonias o plantas. Ese interés no se cubre con los 9 talleres grabados de desarrollo personal y no debe mezclarse con la oferta que se lanza en la landing y el área de miembros. En este informe no se reproducen esas consultas ni se emite ninguna indicación al respecto.</p>
-        <p class="note">Aparecen sobre todo en publicaciones de retiro o evento, no en los videos de identidad o de familia que se recomienda potenciar.</p>
-      </article>
-      <article class="theme">
-        <h3>6. Identidad: dejar de ser la niña buena, poner límites, dar y recibir</h3>
-        <p class="meta">15 comentarios · Prioridad alta · Vehículo: Autoconcepto y autosabotaje, y YO MANIFIESTO</p>
-        <p>Citas: «Decretado...dejaré de ser la dulce y buena gente que soporto de todo.» · «cómo se puede dejar de ser la niña buena?» · «Encontrar el equilibrio entre dar y recibir.»</p>
-        <p class="note">Origen: «Modificar tu identidad es la salida», del 11 de noviembre, 55 segundos, 36,8 mil vistas; y una pieza del 6 de noviembre sobre chica mala frente a chica buena, unos 3 minutos 18 segundos, sin caption, 20 mil vistas y 8,3% de engagement.</p>
-      </article>
-      <article class="theme">
-        <h3>7. Propósito, referentes y lugar de expansión</h3>
-        <p class="meta">4 comentarios · Prioridad baja-media · Vehículo: De la intención a la acción</p>
-        <p>Citas: «Andrea estoy en ese punto, me estoy preguntando donde es mi lugar de expansión y mis referentes» · «Yo quiero aprender a tener referentes»</p>
-        <p class="note">Origen: anuncio del 18 de noviembre de la conferencia del 23 de enero (2 minutos, sin caption, 7,2 mil vistas, 8,8% de engagement); y una pieza del 1 de noviembre sobre roles familiares («hija salvadora») y sensación de vida sin rumbo, unos 3 minutos 36 segundos, sin caption, 15 mil vistas.</p>
-      </article>
-      <article class="theme">
-        <h3>8. Conferencia del 23 de enero y Magnética</h3>
-        <p class="meta">4 comentarios · Prioridad media para el posicionamiento como conferencista</p>
-        <p>Citas: «Felicidades Andrea, donde será la conferencia el 23 de enero ?» · «He ido a sus conferencias excelente conferencia» · «Magnética ffue lo máximo»</p>
-        <p class="note">Origen: anuncio del 18 de noviembre de la conferencia; y una pieza del 28 de octubre (unos 3 minutos 27 segundos, sin caption, 23,8 mil vistas y 14,1% de engagement) que funciona como recap o promo de Magnética o de un retiro.</p>
-      </article>
-      <article class="theme">
-        <h3>9. Formato y audiencia: ¿aplica a hombres?</h3>
-        <p class="meta">3 comentarios · Prioridad baja</p>
-        <p>Citas: «aplica a hombres tambien?» · «Para hombres también?»</p>
-        <p class="note">Origen: la promo de evento del 9 de noviembre y «Modificar tu identidad es la salida», del 11 de noviembre. No hay evidencia suficiente para liderar con Energía femenina y masculina.</p>
-      </article>
-      <article class="theme">
-        <h3>10. Testimonios y prueba social</h3>
-        <p class="meta">2 comentarios · Prioridad baja en volumen, útil para la landing</p>
-        <p>Cita: «Recomendadisimo!!!!! Yo ya lo llevé y wow con toda la estructura que trabajé a partir de alli me está transformando la vida!!!!!»</p>
-        <p class="note">Origen: «Una vida sin hijos! También es vida!», del 4 de noviembre, 35 segundos, 15,1 mil vistas; y la pieza del 1 de noviembre sobre roles familiares.</p>
-      </article>
-    </section>
-
-    <section id="observaciones">
-      <h2>Observaciones del cliente</h2>
-      <p>Si hay un matiz, una corrección o un cambio de orden de lanzamiento, este formulario lo envía al equipo de Founder Hub.</p>
-      <form class="obs" action="https://formsubmit.co/elijoconocimiento@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="Observaciones — Informe Andrea Ayahuasca">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
-        <label for="nombre">Nombre</label>
-        <input id="nombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre">
-        <label for="correo">Correo</label>
-        <input id="correo" name="correo" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
-        <label for="mensaje">Comentarios o correcciones sobre la investigación y el orden de lanzamiento</label>
-        <textarea id="mensaje" name="mensaje" required placeholder="Escribe aquí tus observaciones"></textarea>
-        <button type="submit">Enviar observaciones</button>
-      </form>
-      <p class="note">El envío usa FormSubmit, un servicio externo, y apunta a elijoconocimiento@gmail.com. No se hizo un envío de prueba desde esta página. La primera vez, FormSubmit suele mandar un correo de confirmación a esa bandeja: hay que aceptar el enlace para que los mensajes siguientes lleguen. Si ese paso no se completa, el formulario no entrega nada.</p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="inner">
-      <div class="brand">
-        <span class="logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 3C12 3 7.5 7.5 7.5 14C7.5 16 9 18.5 9 18.5L10.5 21H13.5L15 18.5C15 18.5 16.5 16 16.5 14C16.5 7.5 12 3 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M12 13.5V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M9.5 11H7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M16.5 11H14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M7.5 14C5.5 15 4 17 4 17L9 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M16.5 14C18.5 15 20 17 20 17L15 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        <span class="wordmark">Founder Hub</span>
-      </div>
-      <p>Informe del 27 de noviembre de 2026, elaborado a partir de datos públicos de TikTok. Destino previsto: investigacionandrea.founderhub.club. Las citas se anonimizaron y no se incluyen enlaces a videos. El ancla de S/39 y la promo 2×39 salen de las campañas de Andrea; el precio de Magnética queda pendiente de confirmación.</p>
-    </div>
-  </footer>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrea Ayahuasca — Análisis de audiencia TikTok y estrategia de lanzamiento | Founder Hub</title>
+<meta name="description" content="Informe de Founder Hub: qué pide la audiencia de Andrea Ayahuasca en TikTok (28 oct–27 nov 2026), con métricas, gráficos y el orden de lanzamiento de sus talleres grabados.">
+<meta name="author" content="Founder Hub"><meta name="theme-color" content="#05010a">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05010a;--bg2:#0a0514;--card:#0d0818;--ink:#fafafa;--muted:#a1a1aa;--line:rgba(255,255,255,.10);--line2:rgba(255,255,255,.06);
+--p:#8b5af6;--p2:#6d3aef;--psoft:rgba(139,90,246,.14);--pb:rgba(139,90,246,.35);--blue:#3b82f6;--cy:#0ea5e9;--em:#10b981;--am:#eab308;--or:#f97316;
+--serif:"Playfair Display",Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1.025rem;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--p);text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+.logo-mark{width:2rem;height:2rem;border-radius:.35rem;background:var(--p);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-mark svg{width:1.15rem;height:1.15rem;color:#fff;display:block}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:-.03em;color:#fff}
+header.nav{position:relative;height:4.2rem;display:flex;align-items:center;background:rgba(5,1,10,.9);border-bottom:1px solid var(--line2)}
+.inner{width:min(72rem,100%);margin:0 auto;padding:0 1.25rem}
+header.nav .inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;color:inherit}.brand:hover{text-decoration:none;opacity:.85}
+.nav-meta{color:var(--muted);font-size:.78rem;letter-spacing:.04em}
+/* sticky index */
+#index{position:sticky;top:0;z-index:30;background:rgba(5,1,10,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line2)}
+#index .inner{display:flex;align-items:center;gap:.6rem;padding-top:.55rem;padding-bottom:.55rem}
+#index .lbl{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);flex-shrink:0}
+#index ul{list-style:none;margin:0;padding:0;display:flex;gap:.35rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+#index ul::-webkit-scrollbar{display:none}
+#index li{flex-shrink:0;scroll-snap-align:center}
+#index a{display:block;padding:.38rem .75rem;border-radius:999px;font-size:.8rem;color:#c4c4cc;border:1px solid transparent;white-space:nowrap}
+#index a:hover{text-decoration:none;color:#fff;background:rgba(255,255,255,.05)}
+#index a.on{color:#fff;background:var(--psoft);border-color:var(--pb)}
+#prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:linear-gradient(90deg,var(--p2),var(--p));transform-origin:left;transform:scaleX(0)}
+section{scroll-margin-top:4.2rem}
+.hero{background:radial-gradient(900px 420px at 80% -10%,rgba(139,90,246,.24),transparent 60%),radial-gradient(600px 280px at 0% 90%,rgba(37,99,235,.13),transparent 55%),var(--bg);padding:2.4rem 0 2.2rem;border-bottom:1px solid var(--line2)}
+.kicker{display:inline-block;color:var(--p);font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.9rem}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.85rem,5.4vw,3.15rem);line-height:1.12;letter-spacing:-.03em;margin:0 0 .9rem;max-width:21ch}
+.lede{font-size:1.1rem;color:#d4d4d8;max-width:44rem;margin:0 0 1rem}.date{color:var(--muted);font-size:.9rem;margin:0}
+.cols{min-width:0}.cols>*{min-width:0}.cols.c1{grid-template-columns:1fr}.cal{max-width:640px;margin-left:auto;margin-right:auto}.fn{max-width:760px;margin:0 auto}
+.count{display:inline!important;font:inherit!important;color:inherit!important;margin:0!important;letter-spacing:inherit}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.6rem 0 0}
+.kpi{background:var(--bg2);border:1px solid var(--line);border-radius:.85rem;padding:1rem 1rem .9rem}
+.kpi b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(1.6rem,4.4vw,2.2rem);letter-spacing:-.03em;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.kpi>span{display:block;color:var(--muted);font-size:.8rem;margin-top:.45rem;line-height:1.35}
+main{padding:0 1.25rem 4rem}main>section,.wrap{width:min(72rem,100%);margin:0 auto}
+main>section{padding-top:3.2rem}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.03em;margin:0 0 .9rem}
+h3{font-family:var(--serif);font-weight:700;font-size:1.12rem;letter-spacing:-.02em;margin:0 0 .4rem}
+p{margin:0 0 1rem}.note{color:var(--muted);font-size:.9rem}.est{color:var(--am);font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.cols{display:grid;gap:1rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.1rem 1.2rem;min-width:0}
+.panel h3{margin-bottom:.15rem}.panel .sub{color:var(--muted);font-size:.84rem;margin:0 0 .9rem}
+.callout{background:var(--psoft);border:1px solid var(--pb);border-radius:.85rem;padding:1rem 1.1rem;margin:1rem 0 1.2rem}.callout strong{color:#c4b5fd}
+ul,ol{margin:0 0 1rem;padding-left:1.2rem}li{margin:0 0 .4rem}
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+.js .fillx{transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .in .fillx,.js .fillx.in{transform:scaleX(1)}
+.js .fillY{transform:scaleY(0);transform-origin:bottom;transform-box:fill-box;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .in .fillY,.js .fillY.in{transform:scaleY(1)}
+.js .pop{opacity:0;transform:scale(.6);transform-origin:center;transform-box:fill-box;transition:opacity .5s,transform .5s;transition-delay:var(--d,0s)}
+.js .in .pop{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal,.js .fillx,.js .fillY,.js .pop{opacity:1!important;transform:none!important;transition:none!important}#prog{display:none}}
+/* bars */
+.hb{display:flex;flex-direction:column;gap:.75rem}
+.hb .row{display:grid;gap:.25rem}
+.hb .l{display:flex;justify-content:space-between;gap:.8rem;font-size:.87rem}.hb .l b{font-weight:600;color:#fff}.hb .l span{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hb .t{height:.65rem;border-radius:999px;background:rgba(255,255,255,.06);overflow:hidden}
+.hb .f{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--p2),var(--p))}
+.hb .f.b{background:linear-gradient(90deg,#2563eb,var(--blue))}.hb .f.g{background:linear-gradient(90deg,#059669,var(--em))}.hb .f.a{background:linear-gradient(90deg,#ca8a04,var(--am))}
+.hb .f.dash{background:repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 6px,transparent 6px 12px)}
+svg.chart{width:100%;height:auto;display:block;overflow:visible}
+svg.chart text{font-family:Inter,system-ui,sans-serif;fill:#a1a1aa;font-size:11px}
+svg.chart .gl{stroke:rgba(255,255,255,.08);stroke-width:1}
+/* calendar */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:.3rem}
+.cal .h{font-size:.68rem;text-align:center;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.cal .d{aspect-ratio:1/.9;border-radius:.45rem;border:1px solid var(--line2);padding:.2rem .3rem;font-size:.66rem;color:#a1a1aa;display:flex;flex-direction:column;justify-content:space-between;background:rgba(255,255,255,.02)}
+.cal .d b{font-size:.84rem;color:#fff;font-weight:600;align-self:flex-end;font-variant-numeric:tabular-nums}
+.cal .d.e{border-color:transparent;background:transparent}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin:.6rem 0 0;font-size:.78rem;color:var(--muted)}
+.legend i{display:inline-block;width:.7rem;height:.7rem;border-radius:.2rem;margin-right:.35rem;vertical-align:-1px}
+/* top cards */
+.top5{display:grid;grid-template-columns:1fr;gap:.8rem}
+.vc{display:grid;grid-template-columns:7.2rem 1fr;gap:.9rem;background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:.7rem;align-items:start}
+.vc .cv{position:relative;border-radius:.65rem;overflow:hidden;aspect-ratio:9/16;background:#14101f}
+.vc .cv img{width:100%;height:100%;object-fit:cover}
+.vc .rk{position:absolute;left:.35rem;top:.35rem;background:var(--p);color:#fff;font-weight:700;font-size:.72rem;border-radius:.4rem;padding:.05rem .4rem}
+.vc h3{font-size:1rem;line-height:1.3}.vc .mt{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin-top:.55rem}
+.chip{display:inline-block;font-size:.74rem;padding:.12rem .5rem;border-radius:999px;background:rgba(255,255,255,.06);color:#d4d4d8;font-variant-numeric:tabular-nums}
+.chip.p{background:var(--psoft);color:#c4b5fd}
+.vc .dt{color:var(--muted);font-size:.78rem;margin:0 0 .3rem}
+.wall{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+.wall .w{position:relative;aspect-ratio:9/16;border-radius:.4rem;overflow:hidden;background:#14101f;border:1px solid var(--line2)}
+.wall .w img{width:100%;height:100%;object-fit:cover}
+.wall .w span{position:absolute;left:0;right:0;bottom:0;padding:.5rem .2rem .15rem;font-size:.62rem;text-align:center;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78));font-variant-numeric:tabular-nums}
+.wall .w.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:.3rem;font-size:.6rem;color:#8b8b95;background:repeating-linear-gradient(135deg,#0d0818 0 8px,#120b20 8px 16px)}
+.wall .w .pl{position:absolute;left:0;top:0;width:100%;height:3px}
+/* phones */
+.phones{display:grid;gap:1.1rem;justify-items:center}
+.phone{width:min(17.5rem,100%);aspect-ratio:9/18.4;border-radius:2rem;border:6px solid #1c1530;background:#000;position:relative;overflow:hidden;box-shadow:0 20px 50px rgba(139,90,246,.18)}
+.phone .notch{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:34%;height:.9rem;border-radius:999px;background:#000;z-index:5}
+.phone .scr{position:absolute;inset:0;overflow:hidden;font-size:.72rem}
+.ph-cap{margin:.7rem 0 0;color:var(--muted);font-size:.8rem;text-align:center;max-width:17.5rem}
+.pf{padding:2.4rem .8rem .6rem;background:#0b0710;height:100%;display:flex;flex-direction:column;align-items:center;text-align:center}
+.pf .av{width:3.6rem;height:3.6rem;border-radius:50%;background:linear-gradient(135deg,var(--p2),#c084fc);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:1.4rem;color:#fff}
+.pf .hn{font-weight:600;margin:.4rem 0 .1rem;font-size:.82rem}.pf .st{display:flex;gap:.9rem;margin:.35rem 0 .5rem}.pf .st div b{display:block;font-size:.88rem}.pf .st div span{color:#a1a1aa;font-size:.6rem}
+.pf .btn{background:var(--p);color:#fff;border-radius:.35rem;padding:.3rem 1.6rem;font-weight:600;font-size:.7rem;margin-bottom:.55rem}
+.pf .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;width:calc(100% + 1.6rem);margin:0 -.8rem}
+.pf .grid div{position:relative;aspect-ratio:9/13;background:#14101f;overflow:hidden}.pf .grid img{width:100%;height:100%;object-fit:cover}
+.pf .grid span{position:absolute;left:3px;bottom:2px;font-size:.58rem;color:#fff;text-shadow:0 1px 2px #000}
+.vm{position:absolute;inset:0}.vm img{width:100%;height:100%;object-fit:cover}
+.vm::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.55))}
+.vm .rail{position:absolute;right:.55rem;bottom:3.2rem;z-index:3;display:flex;flex-direction:column;gap:.75rem;align-items:center}
+.vm .rail div{display:flex;flex-direction:column;align-items:center;font-size:.64rem;color:#fff;text-shadow:0 1px 3px #000}
+.vm .rail svg{width:1.55rem;height:1.55rem;color:#fff;margin-bottom:.1rem}
+.vm .bt{position:absolute;left:.7rem;right:3.6rem;bottom:.8rem;z-index:3;color:#fff;font-size:.7rem;text-shadow:0 1px 3px #000}
+.cm{background:#121218;position:absolute;left:0;right:0;bottom:0;top:2.2rem;border-radius:1rem 1rem 0 0;padding:.7rem .75rem;overflow:hidden}
+.cm .hd{text-align:center;font-weight:600;font-size:.74rem;margin-bottom:.55rem}
+.cm .it{display:flex;gap:.5rem;margin-bottom:.6rem}.cm .it .a{width:1.7rem;height:1.7rem;border-radius:50%;background:#2a2150;color:#c4b5fd;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cm .it .a svg{width:.95rem;height:.95rem}.cm .it b{font-size:.68rem;color:#a1a1aa;font-weight:600;display:block}.cm .it p{margin:.05rem 0 0;font-size:.72rem;color:#e4e4e7;line-height:1.35}
+.cm .it .lk{margin-left:auto;color:#71717a;font-size:.62rem;text-align:center;flex-shrink:0}
+.tk{background:#12121a;border:1px solid var(--line);border-radius:1rem;padding:.85rem 1rem .8rem}
+.tk-top{display:flex;align-items:flex-start;gap:.7rem}
+.avatar{width:2.3rem;height:2.3rem;border-radius:50%;flex-shrink:0;background:#2a2150;display:flex;align-items:center;justify-content:center;color:#c4b5fd}.avatar svg{width:1.2rem;height:1.2rem}
+.tk-who{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .55rem}.tk-who b{font-size:.9rem;font-weight:600}.tk-who .time{color:#71717a;font-size:.76rem}
+.tk p{margin:.15rem 0 0;font-size:.93rem;color:#e4e4e7}.tk-foot{margin-top:.5rem;color:#71717a;font-size:.76rem}.tk-foot svg{width:.9rem;height:.9rem;vertical-align:-2px}
+.comments{display:grid;gap:.8rem}
+/* funnel */
+.fn{display:flex;flex-direction:column;align-items:center;gap:.5rem}
+.fn .st{width:var(--w);min-width:min(100%,15rem);max-width:100%;border-radius:.8rem;padding:.9rem 1rem;text-align:center;background:linear-gradient(135deg,rgba(109,58,239,.55),rgba(139,90,246,.3));border:1px solid var(--pb)}
+.fn .st b{display:block;font-family:var(--serif);font-size:1.6rem;line-height:1.1;font-variant-numeric:tabular-nums}.fn .st span{font-size:.82rem;color:#e4e4e7}
+.fn .st small{display:block;color:#c4b5fd;font-size:.72rem;margin-top:.2rem}
+.fn .st.todo{background:transparent;border:1.5px dashed rgba(255,255,255,.28)}.fn .st.todo b{color:#c4c4cc;font-size:1.15rem}.fn .st.todo small{color:var(--am)}
+.fn .ar{color:#6b5aa8;line-height:1}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0 1.3rem;border:1px solid var(--line);border-radius:.85rem;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:38rem}
+th,td{text-align:left;vertical-align:top;padding:.75rem .85rem;border-bottom:1px solid var(--line2)}
+th{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;background:rgba(255,255,255,.03);white-space:nowrap}tr:last-child td{border-bottom:0}
+.prio{display:inline-block;font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.15rem .45rem;border-radius:999px;background:rgba(255,255,255,.06);color:var(--muted);white-space:nowrap}
+.prio.alta{background:var(--psoft);color:#c4b5fd}.prio.media{background:rgba(37,99,235,.15);color:#93c5fd}
+.hm{display:grid;gap:3px;min-width:34rem}.hm .c{border-radius:.3rem;padding:.45rem .3rem;text-align:center;font-size:.76rem;color:#fff;font-variant-numeric:tabular-nums}
+.hm .hh{font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);text-align:center;padding:.2rem 0;align-self:end}.hm .rl{font-size:.82rem;display:flex;align-items:center}
+.funnel{display:grid;gap:.75rem;margin:1.1rem 0 1.3rem}.tier{background:var(--bg2);border:1px solid var(--line);border-radius:.85rem;padding:1rem 1.05rem}
+.tier .label{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--p);font-weight:600;margin:0 0 .3rem}.tier p:last-child{margin:0;color:#d4d4d8;font-size:.93rem}
+.order{list-style:none;padding:0;margin:1rem 0 1.3rem;counter-reset:paso}
+.order li{display:grid;grid-template-columns:2.2rem 1fr;gap:.85rem;margin:0 0 1rem}
+.order li::before{counter-increment:paso;content:counter(paso);width:2.2rem;height:2.2rem;border-radius:.5rem;background:var(--p);color:#fff;font-family:var(--serif);font-weight:700;display:flex;align-items:center;justify-content:center}
+.order h3{margin:.1rem 0 .25rem}
+.theme{background:var(--card);border:1px solid var(--line);border-radius:.85rem;padding:1rem 1.05rem;margin:0 0 .8rem}.theme .meta{color:var(--muted);font-size:.84rem;margin-bottom:.4rem}
+.donutwrap{display:grid;gap:1rem;align-items:center;justify-items:center}
+.donut{width:min(15rem,70%)}.donut circle{transition:opacity .6s}
+.dl{list-style:none;padding:0;margin:0;width:100%}.dl li{display:flex;justify-content:space-between;gap:.8rem;font-size:.85rem;margin:0 0 .45rem;padding:0}
+.dl i{display:inline-block;width:.7rem;height:.7rem;border-radius:.2rem;margin-right:.5rem;vertical-align:-1px}.dl span{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+form.obs{background:var(--bg2);border:1px solid var(--line);border-radius:1rem;padding:1.2rem 1.15rem 1.3rem}
+label{display:block;font-size:.8rem;font-weight:600;margin:0 0 .3rem}
+input[type=text],input[type=email],textarea{width:100%;margin:0 0 1rem;padding:.7rem .8rem;background:#05010a;color:#fff;border:1px solid var(--line);border-radius:.5rem;font-family:inherit;font-size:1rem}
+input:focus,textarea:focus{outline:2px solid var(--p);outline-offset:1px;border-color:var(--p)}textarea{min-height:8rem;resize:vertical}
+button[type=submit]{appearance:none;border:0;cursor:pointer;background:var(--p);color:#fff;font-family:inherit;font-weight:600;font-size:.95rem;padding:.75rem 1.15rem;border-radius:.5rem}
+.honeypot{position:absolute;left:-9999px;opacity:0;height:0}
+footer{border-top:1px solid var(--line2);padding:1.6rem 1.25rem 2.4rem;color:var(--muted);font-size:.85rem}footer .brand{margin-bottom:.8rem}
+@media(min-width:720px){.inner{padding:0 1.75rem}main{padding:0 1.75rem 5rem}.kpis{grid-template-columns:repeat(4,1fr)}.cols.c2{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}
+.top5{grid-template-columns:1fr 1fr}.wall{grid-template-columns:repeat(9,1fr)}.phones{grid-template-columns:repeat(3,1fr);align-items:start}.comments{grid-template-columns:1fr 1fr}.funnel{grid-template-columns:repeat(3,1fr)}
+.donutwrap{grid-template-columns:15rem 1fr}.vc{grid-template-columns:8rem 1fr}.top5 .vc:first-child{grid-column:1/-1}}
+@media print{#index{display:none}body,.hero,.kpi,.panel,.theme,.tk,.vc{background:#fff;color:#111}h1,h2,h3,.wordmark,.kpi b{color:#111}}
+</style></head><body>
+<header class="nav"><div class="inner"><a class="brand" href="#top" id="top"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C12 3 7.5 7.5 7.5 14C7.5 16 9 18.5 9 18.5L10.5 21H13.5L15 18.5C15 18.5 16.5 16 16.5 14C16.5 7.5 12 3 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 13.5V16M9.5 11H7.5M16.5 11H14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M7.5 14C5.5 15 4 17 4 17L9 18.5M16.5 14C18.5 15 20 17 20 17L15 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wordmark">Founder Hub</span></a><span class="nav-meta">Investigación de audiencia</span></div></header>
+<nav id="index" aria-label="Índice del informe"><div class="inner"><span class="lbl">Índice</span><ul><li><a href="#resumen">Resumen</a></li><li><a href="#metodologia">Metodología</a></li><li><a href="#actividad">Actividad</a></li><li><a href="#contenido">Contenido</a></li><li><a href="#engagement">Engagement</a></li><li><a href="#audiencia">Audiencia</a></li><li><a href="#embudo">Embudo</a></li><li><a href="#lanzamiento">Lanzamiento</a></li><li><a href="#talleres">Talleres</a></li><li><a href="#temas">Top 10</a></li><li><a href="#observaciones">Observaciones</a></li></ul></div><div id="prog"></div></nav>
+<div class="hero"><div class="inner"><p class="kicker">Informe de mercado</p>
+<h1>Andrea Ayahuasca — Análisis de audiencia TikTok y estrategia de lanzamiento</h1>
+<p class="lede">No se promociona el curso por su título. Se habla de lo que la audiencia ya pide —el dolor, la pregunta, el gancho— y el taller grabado es el vehículo que responde.</p>
+<p class="date">Founder Hub · 27 de noviembre de 2026 · hora de Lima (UTC−5) · ventana de análisis: 28 oct a 27 nov 2026</p>
+<div class="kpis" aria-label="Métricas destacadas"><div class="kpi reveal"><b><span class="count" data-to="53" data-dec="0" data-suffix="">0</span></b><span>Videos analizados (últimos 30 días)</span></div><div class="kpi reveal"><b><span class="count" data-to="3370" data-dec="0" data-suffix="">0</span></b><span>Videos publicados en el perfil (total)</span></div><div class="kpi reveal"><b><span class="count" data-to="592" data-dec="0" data-suffix="">0</span></b><span>Comentarios revisados</span></div><div class="kpi reveal"><b><span class="count" data-to="16" data-dec="0" data-suffix="">0</span></b><span>Videos leídos a fondo</span></div><div class="kpi reveal"><b><span class="count" data-to="498204" data-dec="0" data-suffix="">0</span></b><span>Vistas de los 53 videos</span></div><div class="kpi reveal"><b><span class="count" data-to="4654" data-dec="0" data-suffix="">0</span></b><span>Mediana de vistas por video</span></div><div class="kpi reveal"><b><span class="count" data-to="7.3" data-dec="1" data-suffix="%">0</span></b><span>Engagement global ponderado</span></div><div class="kpi reveal"><b><span class="count" data-to="23" data-dec="0" data-suffix="">0</span></b><span>Días con publicación, de 31</span></div></div></div></div>
+<main>
+<section id="resumen"><h2 class="reveal">Resumen ejecutivo</h2>
+<div class="callout reveal"><strong>Tema estrella:</strong> «la niña buena y la herencia de mamá y papá», con variaciones que ya están en la conversación: poner límites, dejar de complacer y reconciliarse —o no— con la figura materna, sin forzar el perdón. Los 5 videos de ese pilar son el 9% de las publicaciones y concentran 31% de las vistas del mes.</div>
+<div class="cols c2">
+<div class="reveal " style="--d:0s"><div class="panel"><h3>Lo que más mueve a la audiencia</h3><p class="sub">Datos reales de los 53 videos del mes</p><ul><li>Pilar «niña buena, familia y padres»: 155.800 vistas con 5 videos; mediana de 20.000 contra 4.654 del perfil.</li><li>Video más visto: honrar a papá y mamá, 75.400 vistas, 224 comentarios (117 en el debate de honrar y perdonar) y 616 guardados.</li><li>Pilar «identidad, intuición y prosperidad»: el mejor engagement del mes (10,1%) con 12 videos.</li></ul></div></div>
+<div class="reveal " style="--d:0.1s"><div class="panel"><h3>Lo que pide la audiencia</h3><p class="sub">Comentarios de compra e información</p><ul><li>154 comentarios piden información, precio o lugar de retiros y eventos: acceso presencial.</li><li>81 comentarios piden información o precio del taller de S/39, y 36 piden «quiero 2×39» o dónde pagar, en solo 2 videos de oferta (28.575 vistas): la oferta de entrada ya tiene demanda explícita.</li><li>Por cada 1.000 vistas hay 2,0 comentarios; los DM no son medibles desde datos públicos.</li></ul></div></div>
+</div></section>
+<section id="metodologia"><h2 class="reveal">Metodología</h2>
+<div class="reveal"><p>El análisis se limita de forma exclusiva a videos publicados en los últimos 30 días: del 28 de octubre al 27 de noviembre de 2026. No se usa ni se muestra contenido anterior. De los 3.370 videos del perfil, 53 caen en esa ventana. Se midieron vistas, «me gusta», comentarios, compartidos y guardados. El engagement se calcula como (me gusta + comentarios + compartidos + guardados) / vistas. Los 16 videos con más tracción se leyeron a fondo a partir de 592 comentarios clasificados por tema.</p>
+<p>El título de cada video es el texto en pantalla de su portada, leído manualmente: 43 de los 53 videos no tienen caption y no hay transcripción de audio. La clasificación de comentarios usa reglas de palabras y el contexto del video, así que es aproximada. No se incluyen lives. Las citas son anónimas: no se publican nombres, usuarios ni fotos de seguidores, ni enlaces a videos. Las portadas son contenido público de la propia Andrea; se omiten las 13 en las que aparecen otras personas.</p></div></section>
+<section id="actividad"><h2 class="reveal">Actividad y alcance en 30 días</h2>
+<div class="cols c1">
+<div class="reveal " style="--d:0s"><div class="panel"><h3>Calendario de publicaciones</h3><p class="sub">Publicó en 23 de 31 días; máximo en un día: 5 videos (23 nov y 24 nov)</p><div class="cal"><div class="h">Lun</div><div class="h">Mar</div><div class="h">Mié</div><div class="h">Jue</div><div class="h">Vie</div><div class="h">Sáb</div><div class="h">Dom</div><div class="d e"></div><div class="d e"></div><div class="d" style="background:rgba(139,90,246,0.64);border-color:rgba(139,90,246,.5);color:#fff"><span>2 vid.</span><b>28 oct</b></div><div class="d" style=""><span></span><b>29</b></div><div class="d" style=""><span></span><b>30</b></div><div class="d" style="background:rgba(139,90,246,0.46);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>31</b></div><div class="d" style="background:rgba(139,90,246,0.61);border-color:rgba(139,90,246,.5);color:#fff"><span>3 vid.</span><b>1 nov</b></div><div class="d" style="background:rgba(139,90,246,0.57);border-color:rgba(139,90,246,.5);color:#fff"><span>4 vid.</span><b>2</b></div><div class="d" style=""><span></span><b>3</b></div><div class="d" style="background:rgba(139,90,246,0.78);border-color:rgba(139,90,246,.5);color:#fff"><span>4 vid.</span><b>4</b></div><div class="d" style="background:rgba(139,90,246,0.49);border-color:rgba(139,90,246,.5);color:#fff"><span>3 vid.</span><b>5</b></div><div class="d" style="background:rgba(139,90,246,0.53);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>6</b></div><div class="d" style="background:rgba(139,90,246,0.45);border-color:rgba(139,90,246,.5);color:#fff"><span>3 vid.</span><b>7</b></div><div class="d" style="background:rgba(139,90,246,0.90);border-color:rgba(139,90,246,.5);color:#fff"><span>2 vid.</span><b>8</b></div><div class="d" style="background:rgba(139,90,246,0.57);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>9</b></div><div class="d" style=""><span></span><b>10</b></div><div class="d" style="background:rgba(139,90,246,0.66);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>11</b></div><div class="d" style="background:rgba(139,90,246,0.44);border-color:rgba(139,90,246,.5);color:#fff"><span>3 vid.</span><b>12</b></div><div class="d" style="background:rgba(139,90,246,0.40);border-color:rgba(139,90,246,.5);color:#fff"><span>2 vid.</span><b>13</b></div><div class="d" style="background:rgba(139,90,246,0.42);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>14</b></div><div class="d" style="background:rgba(139,90,246,0.37);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>15</b></div><div class="d" style=""><span></span><b>16</b></div><div class="d" style="background:rgba(139,90,246,0.75);border-color:rgba(139,90,246,.5);color:#fff"><span>2 vid.</span><b>17</b></div><div class="d" style="background:rgba(139,90,246,0.47);border-color:rgba(139,90,246,.5);color:#fff"><span>3 vid.</span><b>18</b></div><div class="d" style=""><span></span><b>19</b></div><div class="d" style=""><span></span><b>20</b></div><div class="d" style="background:rgba(139,90,246,0.46);border-color:rgba(139,90,246,.5);color:#fff"><span>3 vid.</span><b>21</b></div><div class="d" style=""><span></span><b>22</b></div><div class="d" style="background:rgba(139,90,246,0.42);border-color:rgba(139,90,246,.5);color:#fff"><span>5 vid.</span><b>23</b></div><div class="d" style="background:rgba(139,90,246,0.50);border-color:rgba(139,90,246,.5);color:#fff"><span>5 vid.</span><b>24</b></div><div class="d" style="background:rgba(139,90,246,0.36);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>25</b></div><div class="d" style="background:rgba(139,90,246,0.31);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>26</b></div><div class="d" style="background:rgba(139,90,246,0.25);border-color:rgba(139,90,246,.5);color:#fff"><span>1 vid.</span><b>27</b></div></div><div class="legend"><span><i style="background:rgba(139,90,246,.25)"></i>pocas vistas ese día</span><span><i style="background:rgba(139,90,246,.9)"></i>más vistas ese día</span><span><i style="border:1px solid var(--line);"></i>sin publicación</span></div></div></div>
+<div class="reveal " style="--d:0.1s"><div class="panel"><h3>Vistas por video</h3><p class="sub">Orden cronológico; en violeta intenso, los 5 más vistos</p><svg class="chart" viewBox="0 0 700 230" role="img" aria-label="Vistas por video, del 28 de octubre al 27 de noviembre"><line class="gl" x1="40" x2="700" y1="202.0" y2="202.0"/><text x="34" y="206.0" text-anchor="end">0</text><line class="gl" x1="40" x2="700" y1="137.7" y2="137.7"/><text x="34" y="141.7" text-anchor="end">25.000</text><line class="gl" x1="40" x2="700" y1="73.4" y2="73.4"/><text x="34" y="77.4" text-anchor="end">50.000</text><line class="gl" x1="40" x2="700" y1="9.0" y2="9.0"/><text x="34" y="13.0" text-anchor="end">75.000</text><rect class="fillY" style="--d:0.00s" x="41.2" y="140.8" width="10.1" height="61.2" rx="2" fill="#8b5af6"/><rect class="fillY" style="--d:0.01s" x="53.7" y="176.7" width="10.1" height="25.3" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.02s" x="66.1" y="169.1" width="10.1" height="32.9" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.04s" x="78.6" y="163.4" width="10.1" height="38.6" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.05s" x="91.0" y="195.5" width="10.1" height="6.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.06s" x="103.5" y="168.8" width="10.1" height="33.2" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.07s" x="115.9" y="188.7" width="10.1" height="13.3" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.08s" x="128.4" y="192.3" width="10.1" height="9.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.10s" x="140.8" y="174.2" width="10.1" height="27.8" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.11s" x="153.3" y="189.5" width="10.1" height="12.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.12s" x="165.7" y="163.1" width="10.1" height="38.9" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.13s" x="178.2" y="171.9" width="10.1" height="30.1" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.14s" x="190.6" y="183.5" width="10.1" height="18.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.16s" x="203.1" y="141.5" width="10.1" height="60.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.17s" x="215.5" y="190.3" width="10.1" height="11.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.18s" x="228.0" y="195.2" width="10.1" height="6.8" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.19s" x="240.4" y="181.4" width="10.1" height="20.6" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.20s" x="252.9" y="150.5" width="10.1" height="51.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.22s" x="265.4" y="191.5" width="10.1" height="10.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.23s" x="277.8" y="195.2" width="10.1" height="6.8" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.24s" x="290.3" y="189.8" width="10.1" height="12.2" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.25s" x="302.7" y="179.7" width="10.1" height="22.3" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.26s" x="315.2" y="8.0" width="10.1" height="194.0" rx="2" fill="#8b5af6"/><rect class="fillY" style="--d:0.28s" x="327.6" y="139.2" width="10.1" height="62.8" rx="2" fill="#8b5af6"/><rect class="fillY" style="--d:0.29s" x="340.1" y="107.3" width="10.1" height="94.7" rx="2" fill="#8b5af6"/><rect class="fillY" style="--d:0.30s" x="352.5" y="193.3" width="10.1" height="8.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.31s" x="365.0" y="192.8" width="10.1" height="9.2" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.32s" x="377.4" y="191.0" width="10.1" height="11.0" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.34s" x="389.9" y="192.9" width="10.1" height="9.1" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.35s" x="402.3" y="190.0" width="10.1" height="12.0" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.36s" x="414.8" y="178.5" width="10.1" height="23.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.37s" x="427.2" y="187.6" width="10.1" height="14.4" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.38s" x="439.7" y="194.4" width="10.1" height="7.6" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.40s" x="452.1" y="74.9" width="10.1" height="127.1" rx="2" fill="#8b5af6"/><rect class="fillY" style="--d:0.41s" x="464.6" y="194.3" width="10.1" height="7.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.42s" x="477.0" y="193.6" width="10.1" height="8.4" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.43s" x="489.5" y="183.5" width="10.1" height="18.5" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.44s" x="502.0" y="189.2" width="10.1" height="12.8" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.46s" x="514.4" y="192.4" width="10.1" height="9.6" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.47s" x="526.9" y="191.8" width="10.1" height="10.2" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.48s" x="539.3" y="192.3" width="10.1" height="9.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.49s" x="551.8" y="199.3" width="10.1" height="2.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.50s" x="564.2" y="198.8" width="10.1" height="3.2" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.52s" x="576.7" y="196.1" width="10.1" height="5.9" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.53s" x="589.1" y="198.8" width="10.1" height="3.2" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.54s" x="601.6" y="197.7" width="10.1" height="4.3" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.55s" x="614.0" y="195.1" width="10.1" height="6.9" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.56s" x="626.5" y="196.8" width="10.1" height="5.2" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.58s" x="638.9" y="191.3" width="10.1" height="10.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.59s" x="651.4" y="186.3" width="10.1" height="15.7" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.60s" x="663.8" y="189.1" width="10.1" height="12.9" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.61s" x="676.3" y="195.4" width="10.1" height="6.6" rx="2" fill="rgba(139,90,246,.38)"/><rect class="fillY" style="--d:0.62s" x="688.7" y="200.0" width="10.1" height="2.0" rx="2" fill="rgba(139,90,246,.38)"/>
+<line x1="40" x2="700" y1="190.0" y2="190.0" stroke="#eab308" stroke-dasharray="5 4" stroke-width="1.2"/><text x="700" y="185.0" text-anchor="end" style="fill:#eab308">mediana 4.654</text>
+<text x="40" y="222" >28 oct</text><text x="370.0" y="222" text-anchor="middle">12 nov</text><text x="700" y="222" text-anchor="end">27 nov</text></svg><p class="note" style="margin-top:.8rem">Los 5 videos más vistos suman 209.800 vistas, el 42% del total. Los videos de los últimos días aún están madurando.</p></div></div>
+</div>
+<div class="cols c2" style="margin-top:1rem">
+<div class="reveal " style="--d:0s"><div class="panel"><h3>Hora de publicación y rendimiento</h3><p class="sub">Mediana de vistas por franja (hora de Lima). Muestras pequeñas: orientativo</p><div class="hb"><div class="row"><div class="l"><b>Madrugada (0–6 h)</b><span>mediana 4.654 · n=5</span></div><div class="t"><div class="f  fillx" style="width:69.9%;--d:0.00s"></div></div></div><div class="row"><div class="l"><b>Mañana (6–12 h)</b><span>mediana 4.081 · n=9</span></div><div class="t"><div class="f  fillx" style="width:61.3%;--d:0.08s"></div></div></div><div class="row"><div class="l"><b>Tarde (12–18 h)</b><span>mediana 6.654 · n=16</span></div><div class="t"><div class="f  fillx" style="width:100.0%;--d:0.16s"></div></div></div><div class="row"><div class="l"><b>Noche (18–24 h)</b><span>mediana 4.750 · n=23</span></div><div class="t"><div class="f  fillx" style="width:71.4%;--d:0.24s"></div></div></div></div><p class="note" style="margin-top:.8rem">Mejor franja con al menos 3 videos: Tarde (12–18 h) (mediana 6.654, n=16).</p></div></div>
+<div class="reveal " style="--d:0.1s"><div class="panel"><h3>Día de la semana y rendimiento</h3><p class="sub">Mediana de vistas por día de publicación. Muestras pequeñas: orientativo</p><div class="hb"><div class="row"><div class="l"><b>Lunes</b><span>mediana 3.774 · n=10</span></div><div class="t"><div class="f  fillx" style="width:35.0%;--d:0.00s"></div></div></div><div class="row"><div class="l"><b>Martes</b><span>mediana 2.954 · n=7</span></div><div class="t"><div class="f  fillx" style="width:27.4%;--d:0.08s"></div></div></div><div class="row"><div class="l"><b>Miércoles</b><span>mediana 9.818 · n=11</span></div><div class="t"><div class="f  fillx" style="width:91.1%;--d:0.16s"></div></div></div><div class="row"><div class="l"><b>Jueves</b><span>mediana 3.581 · n=7</span></div><div class="t"><div class="f  fillx" style="width:33.2%;--d:0.24s"></div></div></div><div class="row"><div class="l"><b>Viernes</b><span>mediana 4.089 · n=4</span></div><div class="t"><div class="f  fillx" style="width:37.9%;--d:0.32s"></div></div></div><div class="row"><div class="l"><b>Sábado</b><span>mediana 4.416 · n=8</span></div><div class="t"><div class="f  fillx" style="width:41.0%;--d:0.40s"></div></div></div><div class="row"><div class="l"><b>Domingo</b><span>mediana 10.776 · n=6</span></div><div class="t"><div class="f  fillx" style="width:100.0%;--d:0.48s"></div></div></div></div><p class="note" style="margin-top:.8rem">Mejor día con al menos 3 videos: Domingo (mediana 10.776, n=6).</p></div></div>
+</div></section>
+<section id="contenido"><h2 class="reveal">Contenido: pilares, top 5 y portadas</h2>
+<div class="reveal"><p>Cada video se asignó a un pilar según el texto de su portada. Lo que más rinde no es lo que más se publica: el pilar de familia y niña buena tiene 5 videos y el 31% de las vistas.</p></div>
+<div class="panel reveal"><h3>Vistas por pilar de contenido</h3><p class="sub">Suma de vistas, mediana por video y engagement del pilar</p><div class="hb"><div class="row"><div class="l"><b><i style="display:inline-block;width:.65rem;height:.65rem;border-radius:.2rem;background:#8b5af6;margin-right:.45rem"></i>Niña buena, familia y padres</b><span>155.800 vistas · 5 videos</span></div><div class="t"><div class="f fillx" style="width:100.0%;background:#8b5af6;--d:0.00s"></div></div><div class="note" style="margin:.05rem 0 0;font-size:.78rem">Mediana 20.000 vistas · engagement 5,8%</div></div><div class="row"><div class="l"><b><i style="display:inline-block;width:.65rem;height:.65rem;border-radius:.2rem;background:#eab308;margin-right:.45rem"></i>Plantas y retiros de plantas</b><span>97.755 vistas · 9 videos</span></div><div class="t"><div class="f fillx" style="width:62.7%;background:#eab308;--d:0.08s"></div></div><div class="note" style="margin:.05rem 0 0;font-size:.78rem">Mediana 5.177 vistas · engagement 6,7%</div></div><div class="row"><div class="l"><b><i style="display:inline-block;width:.65rem;height:.65rem;border-radius:.2rem;background:#3b82f6;margin-right:.45rem"></i>Identidad, intuición y prosperidad</b><span>76.624 vistas · 12 videos</span></div><div class="t"><div class="f fillx" style="width:49.2%;background:#3b82f6;--d:0.16s"></div></div><div class="note" style="margin:.05rem 0 0;font-size:.78rem">Mediana 4.410 vistas · engagement 10,1%</div></div><div class="row"><div class="l"><b><i style="display:inline-block;width:.65rem;height:.65rem;border-radius:.2rem;background:#10b981;margin-right:.45rem"></i>Eventos y Magnética</b><span>74.326 vistas · 14 videos</span></div><div class="t"><div class="f fillx" style="width:47.7%;background:#10b981;--d:0.24s"></div></div><div class="note" style="margin:.05rem 0 0;font-size:.78rem">Mediana 3.128 vistas · engagement 9,0%</div></div><div class="row"><div class="l"><b><i style="display:inline-block;width:.65rem;height:.65rem;border-radius:.2rem;background:#0ea5e9;margin-right:.45rem"></i>Propósito y proyecto sentido</b><span>35.265 vistas · 7 videos</span></div><div class="t"><div class="f fillx" style="width:22.6%;background:#0ea5e9;--d:0.32s"></div></div><div class="note" style="margin:.05rem 0 0;font-size:.78rem">Mediana 3.270 vistas · engagement 6,4%</div></div><div class="row"><div class="l"><b><i style="display:inline-block;width:.65rem;height:.65rem;border-radius:.2rem;background:#71717a;margin-right:.45rem"></i>Marca personal y conferencia</b><span>29.859 vistas · 4 videos</span></div><div class="t"><div class="f fillx" style="width:19.2%;background:#71717a;--d:0.40s"></div></div><div class="note" style="margin:.05rem 0 0;font-size:.78rem">Mediana 6.092 vistas · engagement 6,6%</div></div><div class="row"><div class="l"><b><i style="display:inline-block;width:.65rem;height:.65rem;border-radius:.2rem;background:#f97316;margin-right:.45rem"></i>Talleres S/39</b><span>28.575 vistas · 2 videos</span></div><div class="t"><div class="f fillx" style="width:18.3%;background:#f97316;--d:0.48s"></div></div><div class="note" style="margin:.05rem 0 0;font-size:.78rem">Mediana 14.288 vistas · engagement 7,9%</div></div></div></div>
+<h3 class="reveal" style="margin-top:1.8rem">Top 5 videos del mes</h3><div class="top5"><article class="vc reveal" style="--d:0.00s"><div class="cv"><img src="img/c7705995035195477269.jpg" alt="Portada del video: La biblia nunca dijo en los 7 mandamientos que debías de PERDONAR A TU PADRE NI A TU MADRE" loading="lazy" width="360" height="640"><span class="rk">#1</span></div><div><p class="dt">8 nov · 328 s · Niña buena, familia y padres</p><h3>La biblia nunca dijo en los 7 mandamientos que debías de PERDONAR A TU PADRE NI A TU MADRE</h3>
+<div class="mt"><span class="chip p">75.400 vistas</span><span class="chip">5,1% engagement</span><span class="chip">2.646 me gusta</span><span class="chip">224 comentarios</span><span class="chip">616 guardados</span><span class="chip">370 compartidos</span></div></div></article><article class="vc reveal" style="--d:0.07s"><div class="cv"><img src="img/c7709273429660290324.jpg" alt="Portada del video: ¿Qué estará pasando en Arequipa en diciembre? Niños Santos, permiso para existir" loading="lazy" width="360" height="640"><span class="rk">#2</span></div><div><p class="dt">17 nov · 222 s · Plantas y retiros de plantas</p><h3>¿Qué estará pasando en Arequipa en diciembre? Niños Santos, permiso para existir</h3>
+<div class="mt"><span class="chip p">49.400 vistas</span><span class="chip">4,9% engagement</span><span class="chip">1.213 me gusta</span><span class="chip">118 comentarios</span><span class="chip">466 guardados</span><span class="chip">615 compartidos</span></div></div></article><article class="vc reveal" style="--d:0.14s"><div class="cv"><img src="img/c7707084886565211413.jpg" alt="Portada del video: Cuando por fin entiendes que sí es posible tenerlo TODO... la solución siempre fue MODIFICAR TU IDENTIDAD DE LA NIÑA BUENA" loading="lazy" width="360" height="640"><span class="rk">#3</span></div><div><p class="dt">11 nov · 55 s · Niña buena, familia y padres</p><h3>Cuando por fin entiendes que sí es posible tenerlo TODO... la solución siempre fue MODIFICAR TU IDENTIDAD DE LA NIÑA BUENA</h3>
+<div class="mt"><span class="chip p">36.800 vistas</span><span class="chip">7,0% engagement</span><span class="chip">2.066 me gusta</span><span class="chip">56 comentarios</span><span class="chip">378 guardados</span><span class="chip">75 compartidos</span></div></div></article><article class="vc reveal" style="--d:0.21s"><div class="cv"><img src="img/c7706290958891011380.jpg" alt="Portada del video: 7 horas de terapia por 39 con dos terapeutas de identidad y constelación familiar" loading="lazy" width="360" height="640"><span class="rk">#4</span></div><div><p class="dt">9 nov · 127 s · Talleres S/39</p><h3>7 horas de terapia por 39 con dos terapeutas de identidad y constelación familiar</h3>
+<div class="mt"><span class="chip p">24.400 vistas</span><span class="chip">7,7% engagement</span><span class="chip">1.178 me gusta</span><span class="chip">115 comentarios</span><span class="chip">376 guardados</span><span class="chip">209 compartidos</span></div></div></article><article class="vc reveal" style="--d:0.28s"><div class="cv"><img src="img/c7701853338542951701.jpg" alt="Portada del video: ¿Qué es una FIESTOTERAPIA? Primer evento en el Perú de Sanación con diversión" loading="lazy" width="360" height="640"><span class="rk">#5</span></div><div><p class="dt">28 oct · 207 s · Eventos y Magnética</p><h3>¿Qué es una FIESTOTERAPIA? Primer evento en el Perú de Sanación con diversión</h3>
+<div class="mt"><span class="chip p">23.800 vistas</span><span class="chip">14,1% engagement</span><span class="chip">3.150 me gusta</span><span class="chip">19 comentarios</span><span class="chip">148 guardados</span><span class="chip">38 compartidos</span></div></div></article></div>
+<h3 class="reveal" style="margin-top:1.8rem">Los 53 videos, en orden cronológico</h3>
+<div class="wall"><div class="w reveal"><i class="pl" style="background:#10b981"></i><img src="img/t7701853338542951701.jpg" alt="Portada del video, 28 oct" loading="lazy" width="150" height="266"><span>28 oct · 23.800</span></div><div class="w reveal"><i class="pl" style="background:#eab308"></i><img src="img/t7701855143226051861.jpg" alt="Portada del video, 28 oct" loading="lazy" width="150" height="266"><span>28 oct · 9.818</span></div><div class="w reveal"><i class="pl" style="background:#8b5af6"></i><img src="img/t7703040282979339540.jpg" alt="Portada del video, 31 oct" loading="lazy" width="150" height="266"><span>31 oct · 12.800</span></div><div class="w reveal"><i class="pl" style="background:#0ea5e9"></i><img src="img/t7703066640602205461.jpg" alt="Portada del video, 1 nov" loading="lazy" width="150" height="266"><span>1 nov · 15.000</span></div><div class="w reveal"><i class="pl" style="background:#0ea5e9"></i><img src="img/t7703375499988339974.jpg" alt="Portada del video, 1 nov" loading="lazy" width="150" height="266"><span>1 nov · 2.532</span></div><div class="w reveal"><i class="pl" style="background:#10b981"></i><img src="img/t7703384110986710292.jpg" alt="Portada del video, 1 nov" loading="lazy" width="150" height="266"><span>1 nov · 12.900</span></div><div class="w reveal"><i class="pl" style="background:#eab308"></i><img src="img/t7703715988193266965.jpg" alt="Portada del video, 2 nov" loading="lazy" width="150" height="266"><span>2 nov · 5.177</span></div><div class="w reveal"><i class="pl" style="background:#eab308"></i><img src="img/t7703718850935688449.jpg" alt="Portada del video, 2 nov" loading="lazy" width="150" height="266"><span>2 nov · 3.766</span></div><div class="w reveal"><i class="pl" style="background:#8b5af6"></i><img src="img/t7703754579799756053.jpg" alt="Portada del video, 2 nov" loading="lazy" width="150" height="266"><span>2 nov · 10.800</span></div><div class="w reveal"><i class="pl" style="background:#0ea5e9"></i><img src="img/t7703778213574495508.jpg" alt="Portada del video, 2 nov" loading="lazy" width="150" height="266"><span>2 nov · 4.846</span></div><div class="w ph reveal"><i class="pl" style="background:#71717a"></i><div>Portada omitida (aparecen participantes)<br>4 nov · 15.100</div></div><div class="w reveal"><i class="pl" style="background:#eab308"></i><img src="img/t7704356647388613908.jpg" alt="Portada del video, 4 nov" loading="lazy" width="150" height="266"><span>4 nov · 11.700</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7704385072320793877.jpg" alt="Portada del video, 4 nov" loading="lazy" width="150" height="266"><span>4 nov · 7.191</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7704415737691000084.jpg" alt="Portada del video, 4 nov" loading="lazy" width="150" height="266"><span>4 nov · 23.500</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7704729962376449300.jpg" alt="Portada del video, 5 nov" loading="lazy" width="150" height="266"><span>5 nov · 4.538</span></div><div class="w reveal"><i class="pl" style="background:#0ea5e9"></i><img src="img/t7704730023856475412.jpg" alt="Portada del video, 5 nov" loading="lazy" width="150" height="266"><span>5 nov · 2.638</span></div><div class="w reveal"><i class="pl" style="background:#10b981"></i><img src="img/t7704888128120638740.jpg" alt="Portada del video, 5 nov" loading="lazy" width="150" height="266"><span>5 nov · 8.025</span></div><div class="w reveal"><i class="pl" style="background:#8b5af6"></i><img src="img/t7705271162397281557.jpg" alt="Portada del video, 6 nov" loading="lazy" width="150" height="266"><span>6 nov · 20.000</span></div><div class="w ph reveal"><i class="pl" style="background:#3b82f6"></i><div>Portada omitida (aparecen participantes)<br>7 nov · 4.081</div></div><div class="w ph reveal"><i class="pl" style="background:#10b981"></i><div>Portada omitida (aparecen participantes)<br>7 nov · 2.643</div></div><div class="w reveal"><i class="pl" style="background:#10b981"></i><img src="img/t7705643457649462548.jpg" alt="Portada del video, 7 nov" loading="lazy" width="150" height="266"><span>7 nov · 4.750</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7705980497691692308.jpg" alt="Portada del video, 8 nov" loading="lazy" width="150" height="266"><span>8 nov · 8.651</span></div><div class="w reveal"><i class="pl" style="background:#8b5af6"></i><img src="img/t7705995035195477269.jpg" alt="Portada del video, 8 nov" loading="lazy" width="150" height="266"><span>8 nov · 75.400</span></div><div class="w reveal"><i class="pl" style="background:#f97316"></i><img src="img/t7706290958891011380.jpg" alt="Portada del video, 9 nov" loading="lazy" width="150" height="266"><span>9 nov · 24.400</span></div><div class="w reveal"><i class="pl" style="background:#8b5af6"></i><img src="img/t7707084886565211413.jpg" alt="Portada del video, 11 nov" loading="lazy" width="150" height="266"><span>11 nov · 36.800</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7707421111021243668.jpg" alt="Portada del video, 12 nov" loading="lazy" width="150" height="266"><span>12 nov · 3.381</span></div><div class="w reveal"><i class="pl" style="background:#10b981"></i><img src="img/t7707458178979466502.jpg" alt="Portada del video, 12 nov" loading="lazy" width="150" height="266"><span>12 nov · 3.581</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7707499527548325141.jpg" alt="Portada del video, 12 nov" loading="lazy" width="150" height="266"><span>12 nov · 4.283</span></div><div class="w ph reveal"><i class="pl" style="background:#3b82f6"></i><div>Portada omitida (aparecen participantes)<br>13 nov · 3.524</div></div><div class="w reveal"><i class="pl" style="background:#10b981"></i><img src="img/t7707537661883452692.jpg" alt="Portada del video, 13 nov" loading="lazy" width="150" height="266"><span>13 nov · 4.654</span></div><div class="w reveal"><i class="pl" style="background:#eab308"></i><img src="img/t7708121038323879220.jpg" alt="Portada del video, 14 nov" loading="lazy" width="150" height="266"><span>14 nov · 9.133</span></div><div class="w ph reveal"><i class="pl" style="background:#3b82f6"></i><div>Portada omitida (aparecen participantes)<br>15 nov · 5.603</div></div><div class="w ph reveal"><i class="pl" style="background:#eab308"></i><div>Portada omitida (aparecen participantes)<br>17 nov · 2.954</div></div><div class="w reveal"><i class="pl" style="background:#eab308"></i><img src="img/t7709273429660290324.jpg" alt="Portada del video, 17 nov" loading="lazy" width="150" height="266"><span>17 nov · 49.400</span></div><div class="w reveal"><i class="pl" style="background:#0ea5e9"></i><img src="img/t7709618796612521236.jpg" alt="Portada del video, 18 nov" loading="lazy" width="150" height="266"><span>18 nov · 3.009</span></div><div class="w reveal"><i class="pl" style="background:#0ea5e9"></i><img src="img/t7709620719277149446.jpg" alt="Portada del video, 18 nov" loading="lazy" width="150" height="266"><span>18 nov · 3.270</span></div><div class="w reveal"><i class="pl" style="background:#71717a"></i><img src="img/t7709639609361321237.jpg" alt="Portada del video, 18 nov" loading="lazy" width="150" height="266"><span>18 nov · 7.207</span></div><div class="w reveal"><i class="pl" style="background:#71717a"></i><img src="img/t7710521292285545749.jpg" alt="Portada del video, 21 nov" loading="lazy" width="150" height="266"><span>21 nov · 4.978</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7710662185227242753.jpg" alt="Portada del video, 21 nov" loading="lazy" width="150" height="266"><span>21 nov · 3.722</span></div><div class="w reveal"><i class="pl" style="background:#0ea5e9"></i><img src="img/t7710850471459605781.jpg" alt="Portada del video, 21 nov" loading="lazy" width="150" height="266"><span>21 nov · 3.970</span></div><div class="w ph reveal"><i class="pl" style="background:#10b981"></i><div>Portada omitida (aparecen participantes)<br>23 nov · 3.782</div></div><div class="w ph reveal"><i class="pl" style="background:#10b981"></i><div>Portada omitida (aparecen participantes)<br>23 nov · 1.050</div></div><div class="w ph reveal"><i class="pl" style="background:#10b981"></i><div>Portada omitida (aparecen participantes)<br>23 nov · 1.231</div></div><div class="w reveal"><i class="pl" style="background:#10b981"></i><img src="img/t7711573682207853844.jpg" alt="Portada del video, 23 nov" loading="lazy" width="150" height="266"><span>23 nov · 2.309</span></div><div class="w ph reveal"><i class="pl" style="background:#10b981"></i><div>Portada omitida (aparecen participantes)<br>23 nov · 1.244</div></div><div class="w ph reveal"><i class="pl" style="background:#10b981"></i><div>Portada omitida (aparecen participantes)<br>24 nov · 1.683</div></div><div class="w ph reveal"><i class="pl" style="background:#10b981"></i><div>Portada omitida (aparecen participantes)<br>24 nov · 2.674</div></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7711802726232886549.jpg" alt="Portada del video, 24 nov" loading="lazy" width="150" height="266"><span>24 nov · 2.033</span></div><div class="w reveal"><i class="pl" style="background:#f97316"></i><img src="img/t7711808180665240853.jpg" alt="Portada del video, 24 nov" loading="lazy" width="150" height="266"><span>24 nov · 4.175</span></div><div class="w reveal"><i class="pl" style="background:#3b82f6"></i><img src="img/t7711808203490692372.jpg" alt="Portada del video, 24 nov" loading="lazy" width="150" height="266"><span>24 nov · 6.117</span></div><div class="w reveal"><i class="pl" style="background:#eab308"></i><img src="img/t7712100954228755733.jpg" alt="Portada del video, 25 nov" loading="lazy" width="150" height="266"><span>25 nov · 5.027</span></div><div class="w reveal"><i class="pl" style="background:#71717a"></i><img src="img/t7712648677537352980.jpg" alt="Portada del video, 26 nov" loading="lazy" width="150" height="266"><span>26 nov · 2.574</span></div><div class="w ph reveal"><i class="pl" style="background:#eab308"></i><div>Portada omitida (aparecen participantes)<br>27 nov · 780</div></div></div><div class="legend"><span><i style="background:#8b5af6"></i>Niña buena, familia y padres</span><span><i style="background:#eab308"></i>Plantas y retiros de plantas</span><span><i style="background:#3b82f6"></i>Identidad, intuición y prosperidad</span><span><i style="background:#10b981"></i>Eventos y Magnética</span><span><i style="background:#0ea5e9"></i>Propósito y proyecto sentido</span><span><i style="background:#71717a"></i>Marca personal y conferencia</span><span><i style="background:#f97316"></i>Talleres S/39</span></div>
+<h3 class="reveal" style="margin-top:1.8rem">Cómo se ve en la plataforma</h3>
+<div class="phones"><div class="reveal " style="--d:0s"><div class="phone"><span class="notch"></span><div class="scr"><div class="pf"><div class="av">A</div><div class="hn">@andreaayahuasca</div><div class="st"><div><b>425</b><span>Siguiendo</span></div><div><b>500 mil</b><span>Seguidores</span></div><div><b>5,5 M</b><span>Me gusta</span></div></div><div class="btn">Seguir</div><div class="grid"><div><img src="img/t7705995035195477269.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 75.400</span></div><div><img src="img/t7709273429660290324.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 49.400</span></div><div><img src="img/t7707084886565211413.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 36.800</span></div><div><img src="img/t7706290958891011380.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 24.400</span></div><div><img src="img/t7701853338542951701.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 23.800</span></div><div><img src="img/t7704415737691000084.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 23.500</span></div><div><img src="img/t7705271162397281557.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 20.000</span></div><div><img src="img/t7703066640602205461.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 15.000</span></div><div><img src="img/t7703384110986710292.jpg" alt="" loading="lazy" width="150" height="266"><span>▶ 12.900</span></div></div></div></div></div><p class="ph-cap">Maqueta del perfil con datos reales: seguidores, me gusta y los 9 videos más vistos del mes (vistas reales en cada portada).</p></div><div class="reveal " style="--d:0.1s"><div class="phone"><span class="notch"></span><div class="scr"><div class="vm"><img src="img/c7705995035195477269.jpg" alt="Portada del video más visto del mes" width="360" height="640"><div class="rail"><div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg>2.646</div><div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>224</div><div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg>616</div><div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 4l8 8-8 8v-5c-6 0-9 2-11 5 1-7 4-11 11-12V4z"/></svg>370</div></div><div class="bt">@andreaayahuasca · 8 nov · 75.400 vistas</div></div></div></div><p class="ph-cap">Maqueta del video más visto del mes con sus métricas reales en la barra lateral.</p></div><div class="reveal " style="--d:0.2s"><div class="phone"><span class="notch"></span><div class="scr"><div class="vm" style="filter:brightness(.45)"><img src="img/c7705995035195477269.jpg" alt="" width="360" height="640"></div><div class="cm"><div class="hd">224 comentarios</div><div class="it"><div class="a"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><b>Seguidora</b><p>HONRAR A TU PADRE Y A TU MADRE, AHI ENCIERRA TODO. AMAR, PERDONAR, NO JUZGAR ETC.</p></div><div class="lk"><svg style="width:.8rem;height:.8rem;display:block;margin:0 auto" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg>70</div></div><div class="it"><div class="a"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><b>Seguidora</b><p>hasta que por fin alguien dice algo real, mi padre apareció después de años, querían que me …</p></div><div class="lk"><svg style="width:.8rem;height:.8rem;display:block;margin:0 auto" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg>35</div></div><div class="it"><div class="a"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><b>Seguidora</b><p>Perdonar siempre. No confundir perdonar con reconciliarte.</p></div><div class="lk"><svg style="width:.8rem;height:.8rem;display:block;margin:0 auto" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg>14</div></div><div class="it"><div class="a"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><b>Seguidora</b><p>¿ COMO PUEDO HONRAR SI NO PERDONO ?</p></div><div class="lk"><svg style="width:.8rem;height:.8rem;display:block;margin:0 auto" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg>3</div></div></div></div></div><p class="ph-cap">Maqueta del panel de comentarios del video más visto. Autoras anónimas («Seguidora»), sin nombre, usuario ni foto; textos tomados de comentarios reales.</p></div></div>
+</section>
+<section id="engagement"><h2 class="reveal">Engagement: guardados, compartidos y distribución</h2>
+<div class="cols c2">
+<div class="reveal " style="--d:0s"><div class="panel"><h3>Composición de la interacción</h3><p class="sub">Totales de los 53 videos y tasa por cada 1.000 vistas</p><div class="hb"><div class="row"><div class="l"><b>Me gusta</b><span>28.379 · 57,0 por cada 1.000 vistas</span></div><div class="t"><div class="f  fillx" style="width:100.0%;--d:0.00s"></div></div></div><div class="row"><div class="l"><b>Guardados</b><span>4.615 · 9,3 por cada 1.000 vistas</span></div><div class="t"><div class="f g fillx" style="width:16.3%;--d:0.10s"></div></div></div><div class="row"><div class="l"><b>Compartidos</b><span>2.508 · 5,0 por cada 1.000 vistas</span></div><div class="t"><div class="f b fillx" style="width:8.8%;--d:0.20s"></div></div></div><div class="row"><div class="l"><b>Comentarios</b><span>1.009 · 2,0 por cada 1.000 vistas</span></div><div class="t"><div class="f a fillx" style="width:3.6%;--d:0.30s"></div></div></div></div><p class="note" style="margin-top:.8rem">Los guardados (4.615) casi duplican a los compartidos (2.508): la audiencia guarda para volver.</p></div></div>
+<div class="reveal " style="--d:0.1s"><div class="panel"><h3>Distribución del engagement por video</h3><p class="sub">Cuántos videos caen en cada tramo. Mediana del perfil: 5,1%</p><div class="hb"><div class="row"><div class="l"><b>menos de 3%</b><span>2 videos</span></div><div class="t"><div class="f  fillx" style="width:10.0%;--d:0.00s"></div></div></div><div class="row"><div class="l"><b>3% a 5%</b><span>20 videos</span></div><div class="t"><div class="f  fillx" style="width:100.0%;--d:0.08s"></div></div></div><div class="row"><div class="l"><b>5% a 7%</b><span>14 videos</span></div><div class="t"><div class="f  fillx" style="width:70.0%;--d:0.16s"></div></div></div><div class="row"><div class="l"><b>7% a 10%</b><span>13 videos</span></div><div class="t"><div class="f  fillx" style="width:65.0%;--d:0.24s"></div></div></div><div class="row"><div class="l"><b>10% a 15%</b><span>2 videos</span></div><div class="t"><div class="f  fillx" style="width:10.0%;--d:0.32s"></div></div></div><div class="row"><div class="l"><b>15% o más</b><span>2 videos</span></div><div class="t"><div class="f  fillx" style="width:10.0%;--d:0.40s"></div></div></div></div></div></div>
+</div></section>
+<section id="audiencia"><h2 class="reveal">Audiencia: qué pide en los comentarios</h2>
+<div class="reveal"><p>Reparto de los 592 comentarios leídos. La información y el precio se separan según el video: los retiros y eventos piden acceso presencial; el taller de 7 horas por S/39 y la promo 2x39 piden comprar ya.</p></div>
+<div class="cols c2">
+<div class="reveal " style="--d:0s"><div class="panel"><h3>Reparto de comentarios por tema</h3><p class="sub">Clasificación aproximada por reglas de palabras y contexto</p><div class="donutwrap"><svg class="donut" viewBox="0 0 200 200" role="img" aria-label="Reparto de 592 comentarios por tema"><circle class="pop" style="--d:0.0s" r="70" cx="100" cy="100" fill="none" stroke="#10b981" stroke-width="30" stroke-dasharray="112.91 326.91" stroke-dashoffset="0.00" transform="rotate(-90 100 100)"/><circle class="pop" style="--d:0.1s" r="70" cx="100" cy="100" fill="none" stroke="#8b5af6" stroke-width="30" stroke-dasharray="85.42 354.40" stroke-dashoffset="-114.41" transform="rotate(-90 100 100)"/><circle class="pop" style="--d:0.2s" r="70" cx="100" cy="100" fill="none" stroke="#f97316" stroke-width="30" stroke-dasharray="85.42 354.40" stroke-dashoffset="-201.34" transform="rotate(-90 100 100)"/><circle class="pop" style="--d:0.3s" r="70" cx="100" cy="100" fill="none" stroke="#3b82f6" stroke-width="30" stroke-dasharray="9.64 430.18" stroke-dashoffset="-288.26" transform="rotate(-90 100 100)"/><circle class="pop" style="--d:0.4s" r="70" cx="100" cy="100" fill="none" stroke="#eab308" stroke-width="30" stroke-dasharray="10.39 429.44" stroke-dashoffset="-299.41" transform="rotate(-90 100 100)"/><circle class="pop" style="--d:0.5s" r="70" cx="100" cy="100" fill="none" stroke="#0ea5e9" stroke-width="30" stroke-dasharray="8.16 431.66" stroke-dashoffset="-311.29" transform="rotate(-90 100 100)"/><circle class="pop" style="--d:0.6s" r="70" cx="100" cy="100" fill="none" stroke="#71717a" stroke-width="30" stroke-dasharray="117.37 322.45" stroke-dashoffset="-320.95" transform="rotate(-90 100 100)"/><text x="100" y="98" text-anchor="middle" style="font-family:Playfair Display,serif;font-size:30px;font-weight:700;fill:#fff">592</text><text x="100" y="118" text-anchor="middle" style="font-size:11px;fill:#a1a1aa">comentarios</text></svg><ul class="dl"><li><div><i style="background:#10b981"></i>Info, precio y dónde de retiros y eventos</div><span>154 · 26%</span></li><li><div><i style="background:#8b5af6"></i>Perdón y honrar a papá y mamá</div><span>117 · 20%</span></li><li><div><i style="background:#f97316"></i>Info, precio y pago del taller de S/39 y la promo 2×39</div><span>117 · 20%</span></li><li><div><i style="background:#3b82f6"></i>Identidad: dejar de ser la niña buena</div><span>15 · 3%</span></li><li><div><i style="background:#eab308"></i>Dudas sobre plantas y ceremonias</div><span>16 · 3%</span></li><li><div><i style="background:#0ea5e9"></i>Propósito, conferencia, hombres y testimonios</div><span>13 · 2%</span></li><li><div><i style="background:#71717a"></i>Sin tema claro (emojis, saludos, opiniones)</div><span>160 · 27%</span></li></ul></div></div></div>
+<div class="reveal " style="--d:0.1s"><div class="panel"><h3>Top 10 de temas por comentarios</h3><p class="sub">Número de comentarios por tema</p><div class="hb"><div class="row"><div class="l"><b>1. Info, precio y dónde de retiros y eventos</b><span>154 comentarios</span></div><div class="t"><div class="f  fillx" style="width:100.0%;--d:0.00s"></div></div></div><div class="row"><div class="l"><b>2. Perdón y honrar a papá y mamá</b><span>117 comentarios</span></div><div class="t"><div class="f  fillx" style="width:76.0%;--d:0.07s"></div></div></div><div class="row"><div class="l"><b>3. Info y precio del taller de S/39 («7 horas por 39»)</b><span>81 comentarios</span></div><div class="t"><div class="f a fillx" style="width:52.6%;--d:0.14s"></div></div></div><div class="row"><div class="l"><b>4. Promo 2x39: quiero y dónde se paga</b><span>36 comentarios</span></div><div class="t"><div class="f a fillx" style="width:23.4%;--d:0.21s"></div></div></div><div class="row"><div class="l"><b>5. Dudas sobre plantas y ceremonias</b><span>16 comentarios</span></div><div class="t"><div class="f  fillx" style="width:10.4%;--d:0.28s"></div></div></div><div class="row"><div class="l"><b>6. Identidad: dejar de ser la niña buena</b><span>15 comentarios</span></div><div class="t"><div class="f  fillx" style="width:9.7%;--d:0.35s"></div></div></div><div class="row"><div class="l"><b>7. Propósito, referentes, lugar de expansión</b><span>4 comentarios</span></div><div class="t"><div class="f  fillx" style="width:2.6%;--d:0.42s"></div></div></div><div class="row"><div class="l"><b>8. Conferencia del 23 de enero y Magnética</b><span>4 comentarios</span></div><div class="t"><div class="f  fillx" style="width:2.6%;--d:0.49s"></div></div></div><div class="row"><div class="l"><b>9. ¿Aplica a hombres? ¿Es grupal?</b><span>3 comentarios</span></div><div class="t"><div class="f  fillx" style="width:1.9%;--d:0.56s"></div></div></div><div class="row"><div class="l"><b>10. Testimonios y prueba social</b><span>2 comentarios</span></div><div class="t"><div class="f  fillx" style="width:1.3%;--d:0.63s"></div></div></div></div></div></div>
+</div>
+<h3 class="reveal" style="margin-top:1.8rem">Lo que escribe la audiencia</h3>
+<div class="reveal"><p>Citas textuales y anónimas de los comentarios (se normalizaron espacios). El gancho de cada video debería sonar como estas frases, no como el título del curso.</p></div>
+<div class="comments"><article class="tk reveal" style="--d:0.00s"><div class="tk-top"><div class="avatar" style="background:#2a2150;color:#c4b5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el video de honrar a papá y mamá</span></div><p>HONRAR A TU PADRE Y A TU MADRE, AHI ENCIERRA TODO. AMAR, PERDONAR, NO JUZGAR ETC.</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg> · 70</div></article><article class="tk reveal" style="--d:0.06s"><div class="tk-top"><div class="avatar" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el mismo debate</span></div><p>¿ COMO PUEDO HONRAR SI NO PERDONO ?</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg></div></article><article class="tk reveal" style="--d:0.12s"><div class="tk-top"><div class="avatar" style="background:#1e3a32;color:#6ee7b7"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el mismo debate</span></div><p>Perdonar siempre. No confundir perdonar con reconciliarte. Puede tomar tiempo, es un proceso dependiendo del daño.</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg> · 14</div></article><article class="tk reveal" style="--d:0.18s"><div class="tk-top"><div class="avatar" style="background:#3b1d3a;color:#f0abfc"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en «Modificar tu identidad es la salida»</span></div><p>Decretado...dejaré de ser la dulce y buena gente que soporto de todo.</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg> · 37</div></article><article class="tk reveal" style="--d:0.00s"><div class="tk-top"><div class="avatar" style="background:#3a2a12;color:#fcd34d"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el mismo video de identidad</span></div><p>cómo se puede dejar de ser la niña buena?</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg></div></article><article class="tk reveal" style="--d:0.06s"><div class="tk-top"><div class="avatar" style="background:#2a2150;color:#c4b5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el mismo video de identidad</span></div><p>Encontrar el equilibrio entre dar y recibir.</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg> · 23</div></article><article class="tk reveal" style="--d:0.12s"><div class="tk-top"><div class="avatar" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el video de Arequipa en diciembre</span></div><p>ME PODRIAS INDICAR LOS PRECIOS</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg> · 2</div></article><article class="tk reveal" style="--d:0.18s"><div class="tk-top"><div class="avatar" style="background:#1e3a32;color:#6ee7b7"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el video de Arequipa en diciembre</span></div><p>Cuando en Abancay</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg></div></article><article class="tk reveal" style="--d:0.00s"><div class="tk-top"><div class="avatar" style="background:#3b1d3a;color:#f0abfc"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en la promo de 2 talleres por 39</span></div><p>quiero 2 x 39</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg></div></article><article class="tk reveal" style="--d:0.06s"><div class="tk-top"><div class="avatar" style="background:#3a2a12;color:#fcd34d"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en la promo de 2 talleres por 39</span></div><p>A donde hay que pagar</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg></div></article><article class="tk reveal" style="--d:0.12s"><div class="tk-top"><div class="avatar" style="background:#2a2150;color:#c4b5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en el video de la conferencia con Ismael Cala</span></div><p>Felicidades Andrea, donde será la conferencia el 23 de enero ?</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg></div></article><article class="tk reveal" style="--d:0.18s"><div class="tk-top"><div class="avatar" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><div class="tk-who"><b>Seguidora</b><span class="time">en un video de propósito de vida</span></div><p>Recomendadisimo!!!!! Yo ya lo llevé y wow con toda la estructura que trabajé a partir de alli me está transformando la vida!!!!!</p></div></div><div class="tk-foot"><svg style="width:.9rem;height:.9rem;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.7-9.3C.7 8.3 2.4 5 5.6 4.6 7.7 4.3 9.4 5.4 12 7.8c2.6-2.4 4.3-3.5 6.4-3.2 3.2.4 4.9 3.7 3.3 7.1C19.5 16.4 12 21 12 21z"/></svg> · 6</div></article></div></section>
+<section id="embudo"><h2 class="reveal">Embudo: de la vista a la conversación</h2>
+<div class="cols c1">
+<div class="reveal " style="--d:0s"><div class="panel"><h3>TikTok → comentarios → DM → respuesta</h3><p class="sub">Las dos primeras etapas son datos reales; las dos últimas están por medir</p><div class="fn">
+<div class="st reveal" style="--w:100%"><b><span class="count" data-to="498204">0</span></b><span>Vistas de los 53 videos (dato real)</span><small>engagement global 7,3%</small></div><div class="ar">▼</div>
+<div class="st reveal" style="--w:62%;--d:.1s"><b><span class="count" data-to="1009">0</span></b><span>Comentarios en esos videos (dato real)</span><small>2,0 por cada 1.000 vistas · 592 leídos y clasificados</small></div><div class="ar">▼</div>
+<div class="st todo reveal" style="--w:46%;--d:.2s"><b>Mensajes directos</b><span>Por medir</span><small>Sin dato: no hay acceso a los DM</small></div><div class="ar">▼</div>
+<div class="st todo reveal" style="--w:34%;--d:.3s"><b>Respuesta y venta</b><span>Por medir</span><small>Sin dato: conversaciones respondidas y pagos</small></div></div><p class="note" style="margin-top:.9rem">Anchos ilustrativos, no proporcionales. Para completar el embudo hay que medir: mensajes directos recibidos por palabra clave, porcentaje respondido y tiempo a la primera respuesta, clics a la landing y pagos por taller.</p></div></div>
+<div>
+<div class="reveal " style="--d:0.1s"><h3 style="margin-top:1.2rem">Escalera de oferta: bajo, medio y alto ticket</h3><div class="funnel"><div class="tier"><p class="label">Bajo</p><h3>Talleres grabados</h3><p>ADN de mamá a S/39 como primera compra. Luego Autoconcepto y autosabotaje y YO MANIFIESTO en el bundle 2×39. Se vende desde una landing; el precio de S/39 sale de las campañas de Andrea.</p></div><div class="tier"><p class="label">Medio</p><h3>Acceso conjunto (propuesta)</h3><p>Propuesta a validar con Andrea: un acceso conjunto a los 9 talleres para quien ya compró el primero. Formato y precio por definir.</p></div><div class="tier"><p class="label">Alto</p><h3>Magnética y conferencia</h3><p>Lista de espera para Magnética y para la conferencia del 23 de enero («cambio de identidad y permiso para existir»), alimentada desde TikTok y desde los talleres. El precio de Magnética queda por confirmar con Andrea.</p></div></div></div>
+</div></div></section>
+<section id="lanzamiento"><h2 class="reveal">Orden de lanzamiento recomendado</h2>
+<div class="reveal"><p>El hook sale del dolor que ya está en los comentarios. El curso es el vehículo, no el titular. El bundle 2×39, que ya genera «quiero» y «dónde se paga», es la oferta de entrada.</p></div>
+<ol class="order">
+<li class="reveal"><div><h3>ADN de mamá</h3><p>Se lanza primero. El mensaje no es el título del taller; es «¿cómo honro a mi mamá si no la perdono?» y «honrar sin reconciliarte a la fuerza». Es el video de mayor alcance del mes (75.400 vistas, 117 comentarios en ese debate).</p></div></li>
+<li class="reveal" style="--d:.07s"><div><h3>Autoconcepto y autosabotaje</h3><p>Segundo paso, en bundle 2×39 con el anterior. El mensaje es «dejar de ser la niña buena», poner límites y dejar de complacer. El video «Modificar tu identidad es la salida» tuvo 36,8 mil vistas y 7,0% de engagement; el de «la niña buena se queda en casa mientras la mala va a todas partes», 20 mil.</p></div></li>
+<li class="reveal" style="--d:.14s"><div><h3>YO MANIFIESTO</h3><p>Tercer taller: sostener la nueva identidad, no solo desearla. Se apoya en comentarios como «Decretado… dejaré de ser la dulce y buena gente» y en el pilar de identidad y prosperidad, el de mejor engagement del mes (10,1%). No se promociona como un título abstracto, sino como la estructura interna que sostiene el nuevo yo.</p></div></li>
+<li class="reveal" style="--d:.21s"><div><h3>El resto, según lo que pide la audiencia</h3><p>Después: El precio que me quieran y Dinero y yo (hooks de esfuerzo, sacrificio y prosperidad con engagement alto, aunque con pocos comentarios); De la intención a la acción (propósito, referentes y la conferencia del 23 de enero); y por último El dolor mi maestro, Energía femenina y masculina y La frecuencia de la coherencia, sin demanda visible en estos 30 días.</p></div></li></ol></section>
+<section id="talleres"><h2 class="reveal">Los 9 talleres frente a la demanda de TikTok</h2>
+<div class="reveal"><p>Comparación de los talleres del correo «TALLERES ILUMINA 2026» con lo que pidió y conversó la audiencia en los últimos 30 días.</p></div>
+<div class="table-wrap reveal"><table><thead><tr><th>Taller</th><th>Qué usar en el hook (no el título)</th><th>Evidencia en el mes</th><th>Prioridad</th></tr></thead><tbody>
+<tr><td>ADN de mamá</td><td>Honrar a la madre y al padre sin forzar el perdón; el vínculo interno frente a la relación.</td><td>Video más visto del mes (75,4 mil vistas; 117 comentarios del debate). Otros 4 videos de familia y niña buena.</td><td><span class="prio alta">1. Primero</span></td></tr>
+<tr><td>Autoconcepto y autosabotaje</td><td>Dejar de ser «la niña buena», poner límites, dejar de complacer.</td><td>«Modificar tu identidad es la salida» (36,8 mil vistas, 7,0%) y niña buena frente a chica mala (20 mil vistas, 8,3%).</td><td><span class="prio alta">2. Bundle 2×39</span></td></tr>
+<tr><td>YO MANIFIESTO</td><td>Sostener la nueva identidad; «decretado» como decisión, no como ritual.</td><td>Comentarios de identificación en los videos de identidad; pilar de identidad y prosperidad con engagement de 10,1%.</td><td><span class="prio alta">3. Siguiente</span></td></tr>
+<tr><td>El precio que me quieran</td><td>«¿Quién te enseñó que el sacrificio es clave para el éxito?» y «ganas tan poco pese a lo mucho que te esfuerzas».</td><td>Video de sacrificio y éxito: 23,5 mil vistas y 19,2% de engagement, el más alto del mes; «ganas tan poco pese a lo mucho que te esfuerzas»: 9,9%.</td><td><span class="prio media">4. Complemento</span></td></tr>
+<tr><td>Dinero y yo</td><td>Prosperidad, esfuerzo y espiritualidad con dinero.</td><td>Hooks de prosperidad en varios videos del pilar de identidad; casi sin comentarios que lo nombren.</td><td><span class="prio media">5. Complemento</span></td></tr>
+<tr><td>De la intención a la acción</td><td>Propósito, proyecto sentido, referentes y «vivir en vez de sobrevivir».</td><td>7 videos de propósito (35 mil vistas); 4 comentarios sobre referentes y lugar de expansión; el anuncio del lugar de la conferencia del 23 de enero tuvo 2,6 mil vistas (8,0%).</td><td><span class="prio media">6. Alternativo</span></td></tr>
+<tr><td>El dolor mi maestro</td><td>Soltar el sufrimiento (hipótesis).</td><td>Sin video del mes que lo nombre de forma explícita; el de sacrificio y éxito toca una idea cercana.</td><td><span class="prio">Validar antes</span></td></tr>
+<tr><td>Energía femenina y masculina</td><td>Sin dolor claro en comentarios; solo preguntan si aplica a hombres.</td><td>Tres comentarios del tipo «¿aplica a hombres también?». Los eventos de transformación femenina (Magnética) sí tienen presencia en el contenido.</td><td><span class="prio">No liderar</span></td></tr>
+<tr><td>La frecuencia de la coherencia</td><td>Sin demanda visible en esta ventana.</td><td>Sin evidencia en los comentarios ni en las portadas del mes.</td><td><span class="prio">Más adelante</span></td></tr>
+</tbody></table></div>
+<div class="panel reveal"><h3>Mapa de calor: taller por tema</h3><p class="sub"><span class="est">Estimación editorial</span> · afinidad de cada taller con los temas de la audiencia, según su nombre y descripción. No es una métrica medida: validar con el temario de cada taller.</p><div class="table-wrap" style="margin:0;border:0"><div class="hm" style="grid-template-columns:minmax(9rem,1.6fr) repeat(5,1fr)"><div></div><div class="hh">Padres y perdón</div><div class="hh">Niña buena y límites</div><div class="hh">Identidad y prosperidad</div><div class="hh">Propósito</div><div class="hh">Eventos y acceso</div><div class="rl">ADN de mamá</div><div class="c" style="background:rgba(139,90,246,0.95)">alto</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="rl">Autoconcepto y autosabotaje</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.95)">alto</div><div class="c" style="background:rgba(139,90,246,0.55)">medio</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="rl">YO MANIFIESTO</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.55)">medio</div><div class="c" style="background:rgba(139,90,246,0.95)">alto</div><div class="c" style="background:rgba(139,90,246,0.55)">medio</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="rl">El precio que me quieran</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.55)">medio</div><div class="c" style="background:rgba(139,90,246,0.95)">alto</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="rl">De la intención a la acción</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.95)">alto</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="rl">Dinero y yo</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.95)">alto</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="rl">El dolor mi maestro</div><div class="c" style="background:rgba(139,90,246,0.55)">medio</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="rl">Energía femenina y masculina</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.55)">medio</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="rl">La frecuencia de la coherencia</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.28)">bajo</div><div class="c" style="background:rgba(139,90,246,0.06)">·</div></div></div></div></section>
+<section id="temas"><h2 class="reveal">Detalle del top 10, con origen de cada tema</h2>
+<div class="reveal"><p>Los videos se describen por el texto de su portada. No se incluyen enlaces.</p></div>
+<article class="theme reveal"><h3>1. Información, precio y lugar de retiros y eventos</h3><p class="meta">154 comentarios · Prioridad alta · No encaja con un taller grabado; sí con Magnética, retiros y lista de espera</p><p>Citas: «cómo me inscribo?» · «recién veo este video, me anoto para febrero.» · «Cuando en Abancay» · «es presencial o virtual»</p><p class="note">Origen: «Niños Santos, permiso para existir», sobre Arequipa en diciembre (17 nov, 49,4 mil vistas, 615 compartidos); «¿Quieres saber dónde son nuestros retiros? 27, 28 y 29» (14 nov); «Primer retiro en el Perú de transformación femenina» (1 nov); y la Fiestoterapia (28 oct).</p></article>
+<article class="theme reveal"><h3>2. Perdón y honrar a papá y mamá, sin reconciliarte a la fuerza</h3><p class="meta">117 comentarios · Prioridad alta · Vehículo: ADN de mamá</p><p>Citas: «HONRAR A TU PADRE Y A TU MADRE, AHI ENCIERRA TODO» · «¿ COMO PUEDO HONRAR SI NO PERDONO ?» · «No confundir perdonar con reconciliarte.»</p><p class="note">Origen: «La biblia nunca dijo en los 7 mandamientos que debías de perdonar a tu padre ni a tu madre» (8 nov, 5 min 28 s): 75,4 mil vistas, 224 comentarios, 616 guardados. La evidencia de comentarios sale de una sola pieza: conviene validarla con 3 o 4 videos nuevos antes de invertir en anuncios.</p></article>
+<article class="theme reveal"><h3>3. Información y precio del taller de S/39</h3><p class="meta">81 comentarios · Prioridad alta · Vehículo: los talleres grabados a S/39</p><p>Citas: «ME PODRIAS INDICAR LOS PRECIOS» · «Información» · «es presencial o virtual»</p><p class="note">Origen: «7 horas de terapia por 39 con dos terapeutas de identidad y constelación familiar» (9 nov, 24,4 mil vistas, 7,7% de engagement).</p></article>
+<article class="theme reveal"><h3>4. Promo 2×39: quiero y dónde se paga</h3><p class="meta">36 comentarios · Prioridad media · Vehículo: el bundle 2×39</p><p>Citas: «quiero 2 x 39» · «A donde hay que pagar»</p><p class="note">Origen: «Zona de genialidad e identidad de un emprendimiento: 2 talleres por 39» (24 nov, 4,2 mil vistas, 9,0% de engagement). Señal más clara de compra de bajo ticket por comentario.</p></article>
+<article class="theme reveal"><h3>5. Consultas sobre ceremonias y plantas</h3><p class="meta">16 comentarios · Prioridad baja para el lanzamiento de cursos · Marca aparte</p><p>Una parte de la audiencia escribe para preguntar por ceremonias o plantas. Ese interés no se cubre con los 9 talleres grabados de desarrollo personal y no debe mezclarse con la oferta que se lanza en la landing y el área de miembros. En este informe no se reproducen esas consultas ni se emite ninguna indicación al respecto.</p></article>
+<article class="theme reveal"><h3>6. Identidad: dejar de ser la niña buena, poner límites, dar y recibir</h3><p class="meta">15 comentarios · Prioridad alta · Vehículo: Autoconcepto y autosabotaje, y YO MANIFIESTO</p><p>Citas: «Decretado...dejaré de ser la dulce y buena gente que soporto de todo.» · «cómo se puede dejar de ser la niña buena?» · «Encontrar el equilibrio entre dar y recibir.»</p><p class="note">Origen: «Cuando por fin entiendes que sí es posible tenerlo todo… la solución siempre fue modificar tu identidad de la niña buena» (11 nov, 55 s, 36,8 mil vistas); y «La niña buena se queda en su casa mientras la mala va a todas partes» (6 nov, 20 mil vistas, 8,3%).</p></article>
+<article class="theme reveal"><h3>7. Propósito, referentes y lugar de expansión</h3><p class="meta">4 comentarios · Prioridad baja-media · Vehículo: De la intención a la acción</p><p>Citas: «Andrea estoy en ese punto, me estoy preguntando donde es mi lugar de expansión y mis referentes» · «Yo quiero aprender a tener referentes»</p><p class="note">Origen: «Hoy te muestro el lugar donde será mi primera conferencia este 23 de enero» (26 nov, 2,6 mil vistas); y los 7 videos de propósito y proyecto sentido (1 al 21 nov, 35 mil vistas en total).</p></article>
+<article class="theme reveal"><h3>8. Conferencia del 23 de enero y Magnética</h3><p class="meta">4 comentarios · Prioridad media para el posicionamiento como conferencista</p><p>Citas: «Felicidades Andrea, donde será la conferencia el 23 de enero ?» · «He ido a sus conferencias excelente conferencia» · «Magnética ffue lo máximo»</p><p class="note">Origen: el video con Ismael Cala sobre la conferencia (18 nov, 7,2 mil vistas, 8,8%), el anuncio del lugar (26 nov, «cambio de identidad y permiso para existir») y las piezas de Magnética del mes.</p></article>
+<article class="theme reveal"><h3>9. Formato y audiencia: ¿aplica a hombres?</h3><p class="meta">3 comentarios · Prioridad baja</p><p>Citas: «aplica a hombres tambien?» · «Para hombres también?»</p><p class="note">Sin evidencia suficiente para liderar con Energía femenina y masculina.</p></article>
+<article class="theme reveal"><h3>10. Testimonios y prueba social</h3><p class="meta">2 comentarios · Prioridad baja en volumen, útil para la landing</p><p>Cita: «Recomendadisimo!!!!! Yo ya lo llevé y wow con toda la estructura que trabajé a partir de alli me está transformando la vida!!!!!»</p><p class="note">Sirven como prueba social, no como demanda de un tema nuevo.</p></article></section>
+<section id="observaciones"><h2 class="reveal">Observaciones del cliente</h2>
+<div class="reveal"><p>Si hay un matiz, una corrección o un cambio de orden de lanzamiento, este formulario lo envía al equipo de Founder Hub.</p>
+<form class="obs" action="https://formsubmit.co/elijoconocimiento@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Observaciones — Informe Andrea Ayahuasca"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
+<label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre">
+<label for="correo">Correo</label><input id="correo" name="correo" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
+<label for="mensaje">Comentarios o correcciones sobre la investigación y el orden de lanzamiento</label><textarea id="mensaje" name="mensaje" required placeholder="Escribe aquí tus observaciones"></textarea>
+<button type="submit">Enviar observaciones</button></form>
+<p class="note" style="margin-top:.9rem">El envío usa FormSubmit, un servicio externo, y apunta a elijoconocimiento@gmail.com. No se hizo un envío de prueba desde esta página. La primera vez, FormSubmit suele mandar un correo de confirmación a esa bandeja: hay que aceptar el enlace para que los mensajes siguientes lleguen. Si ese paso no se completa, el formulario no entrega nada.</p></div></section>
+</main>
+<footer><div class="inner"><div class="brand"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C12 3 7.5 7.5 7.5 14C7.5 16 9 18.5 9 18.5L10.5 21H13.5L15 18.5C15 18.5 16.5 16 16.5 14C16.5 7.5 12 3 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 13.5V16M9.5 11H7.5M16.5 11H14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M7.5 14C5.5 15 4 17 4 17L9 18.5M16.5 14C18.5 15 20 17 20 17L15 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wordmark">Founder Hub</span></div><p>Informe del 27 de noviembre de 2026, elaborado a partir de datos públicos de TikTok del 28 de octubre al 27 de noviembre de 2026. Destino previsto: investigacionandrea.founderhub.club. Las citas se anonimizaron y no se incluyen enlaces a videos. Estimaciones: solo el mapa de calor taller por tema y las metas del embudo; todo lo demás sale de los datos del perfil y de los comentarios. El ancla de S/39 y la promo 2×39 salen de las campañas de Andrea; el precio de Magnética queda pendiente de confirmación.</p></div></footer>
+<script>
+(function(){
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fmt(n,d){var s=Math.abs(n).toFixed(d||0).split('.');s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return s.join(',');}
+var counters=[].slice.call(document.querySelectorAll('.count'));
+function setCount(el,v){el.textContent=fmt(v,+el.dataset.dec||0)+(el.dataset.suffix||'');}
+function runCount(el){if(el._d)return;el._d=1;var to=parseFloat(el.dataset.to);if(reduce){setCount(el,to);return;}
+var t0=null,dur=1300;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);setCount(el,to*e);if(p<1)requestAnimationFrame(step);else setCount(el,to);}requestAnimationFrame(step);}
+counters.forEach(function(el){setCount(el,reduce?parseFloat(el.dataset.to):0);});
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll&&e.target.querySelectorAll('.count').forEach(runCount);if(e.target.classList.contains('count'))runCount(e.target);io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+var els=[].slice.call(document.querySelectorAll('.reveal,.fillx,.fillY,.count'));
+if(io&&!reduce){els.forEach(function(el){io.observe(el);});}else{els.forEach(function(el){el.classList.add('in');});counters.forEach(function(el){setCount(el,parseFloat(el.dataset.to));});}
+/* active section in index + progress */
+var links=[].slice.call(document.querySelectorAll('#index a')),map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+var secs=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);
+var ul=document.querySelector('#index ul');
+function mark(id){links.forEach(function(a){var on=a===map[id];a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+ var a=map[id];if(a&&ul){var l=a.offsetLeft-(ul.clientWidth-a.offsetWidth)/2;ul.scrollTo({left:l,behavior:reduce?'auto':'smooth'});}}
+if('IntersectionObserver' in window){var cur=null;var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.target.id!==cur){cur=e.target.id;mark(cur);}});},{rootMargin:'-30% 0px -60% 0px',threshold:0});secs.forEach(function(s){so.observe(s);});}
+var prog=document.getElementById('prog');
+function onScroll(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;if(prog&&m>0)prog.style.transform='scaleX('+Math.min(h.scrollTop/m,1)+')';}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script></body></html>
