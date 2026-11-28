@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrea Ayahuasca — Análisis de audiencia TikTok y estrategia de lanzamiento | Founder Hub</title>
+  <meta name="description" content="Informe de Founder Hub: qué pide la audiencia de Andrea Ayahuasca en TikTok (28 oct–27 nov 2026) y el orden de lanzamiento de sus talleres grabados.">
+  <meta name="author" content="Founder Hub">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05010a;
+      --bg-2: #0a0514;
+      --card: #0d0818;
+      --ink: #fafafa;
+      --muted: #a1a1aa;
+      --line: rgba(255,255,255,.10);
+      --line-soft: rgba(255,255,255,.06);
+      --primary: #8b5af6;
+      --primary-2: hsl(258 90% 66%);
+      --primary-fg: #fff;
+      --primary-soft: rgba(139,90,246,.14);
+      --primary-border: rgba(139,90,246,.35);
+      --accent: #2563eb;
+      --radius: .5rem;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: Inter, system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.025rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .logo-mark {
+      width: 2rem; height: 2rem; border-radius: .35rem;
+      background: var(--primary);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .logo-mark svg { width: 1.15rem; height: 1.15rem; color: #fff; display: block; }
+    .wordmark { font-family: var(--serif); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.03em; color: #fff; }
+    header.nav {
+      position: sticky; top: 0; z-index: 20;
+      height: 5rem;
+      display: flex; align-items: center;
+      background: rgba(5,1,10,.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line-soft);
+    }
+    header.nav .inner {
+      width: min(72rem, 100%);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .brand { display: flex; align-items: center; gap: .5rem; color: inherit; text-decoration: none; }
+    .brand:hover { text-decoration: none; opacity: .85; }
+    .nav-meta { color: var(--muted); font-size: .8rem; letter-spacing: .04em; }
+    .hero {
+      background:
+        radial-gradient(900px 420px at 80% -10%, rgba(139,90,246,.22), transparent 60%),
+        radial-gradient(600px 280px at 0% 80%, rgba(37,99,235,.12), transparent 55%),
+        var(--bg);
+      padding: 2.6rem 1.25rem 2.2rem;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .hero .inner, main, footer .inner { width: min(72rem, 100%); margin: 0 auto; }
+    .kicker {
+      display: inline-flex; align-items: center; gap: .5rem;
+      color: var(--primary); font-size: .78rem; font-weight: 600;
+      letter-spacing: .12em; text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: var(--serif); font-weight: 700;
+      font-size: clamp(1.85rem, 5.4vw, 3.15rem);
+      line-height: 1.12; letter-spacing: -0.03em;
+      margin: 0 0 .9rem; max-width: 20ch;
+    }
+    .lede { font-size: 1.12rem; color: #d4d4d8; max-width: 44rem; margin: 0 0 1rem; }
+    .date { color: var(--muted); font-size: .92rem; margin: 0; }
+    .kpis {
+      display: grid; grid-template-columns: 1fr 1fr; gap: .75rem;
+      margin: 2rem 0 0;
+    }
+    .kpi {
+      background: var(--bg-2);
+      border: 1px solid var(--line);
+      border-radius: .85rem;
+      padding: 1.05rem 1.1rem 1rem;
+    }
+    .kpi b {
+      display: block; font-family: var(--serif); font-weight: 700;
+      font-size: clamp(1.7rem, 4vw, 2.15rem); letter-spacing: -0.03em; line-height: 1;
+      color: #fff;
+    }
+    .kpi span { display: block; color: var(--muted); font-size: .82rem; margin-top: .4rem; }
+    nav.toc {
+      display: flex; flex-wrap: wrap; gap: .35rem 1.1rem;
+      padding: 1rem 0 0;
+    }
+    nav.toc a { color: #a1a1aa; font-size: .82rem; }
+    nav.toc a:hover { color: #fff; text-decoration: none; }
+    main { padding: 0 1.25rem 4.5rem; }
+    section { padding-top: 3rem; }
+    h2 {
+      font-family: var(--serif); font-weight: 700;
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      letter-spacing: -0.03em; margin: 0 0 1rem;
+    }
+    h3 {
+      font-family: var(--serif); font-weight: 700;
+      font-size: 1.15rem; letter-spacing: -0.02em; margin: 0 0 .45rem;
+    }
+    p { margin: 0 0 1rem; }
+    .note { color: var(--muted); font-size: .92rem; }
+    .callout {
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: .85rem;
+      padding: 1.05rem 1.15rem;
+      margin: 1.1rem 0 1.3rem;
+    }
+    .callout strong { color: var(--primary); }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.2rem; }
+    li { margin: 0 0 .4rem; }
+    .bars { display: flex; flex-direction: column; gap: .7rem; margin: 1.2rem 0 1.4rem; }
+    .bar-row { display: grid; grid-template-columns: 1fr; gap: .3rem; }
+    .bar-label { display: flex; justify-content: space-between; gap: 1rem; font-size: .88rem; }
+    .bar-label span { color: var(--muted); }
+    .bar-label b { font-weight: 600; color: #fff; }
+    .bar-track {
+      height: .7rem; border-radius: 999px;
+      background: rgba(255,255,255,.06);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, #6d3aef, var(--primary));
+      min-width: .4rem;
+    }
+    .comments {
+      display: grid; gap: .85rem;
+      margin: 1.1rem 0 1.3rem;
+    }
+    .tk {
+      background: #12121a;
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      padding: .9rem 1rem .85rem;
+    }
+    .tk-top { display: flex; align-items: flex-start; gap: .7rem; }
+    .avatar {
+      width: 2.35rem; height: 2.35rem; border-radius: 50%; flex-shrink: 0;
+      background: #2a2150;
+      display: flex; align-items: center; justify-content: center;
+      color: #c4b5fd;
+    }
+    .avatar svg { width: 1.2rem; height: 1.2rem; }
+    .tk-who { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .55rem; }
+    .tk-who b { font-size: .92rem; font-weight: 600; }
+    .tk-who .time { color: #71717a; font-size: .78rem; }
+    .tk p { margin: .15rem 0 0; font-size: .95rem; color: #e4e4e7; }
+    .tk-foot {
+      display: flex; align-items: center; gap: 1rem;
+      margin-top: .55rem; color: #71717a; font-size: .78rem;
+    }
+    .tk-foot svg { width: .95rem; height: .95rem; vertical-align: -2px; }
+    .table-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      margin: 1rem 0 1.3rem;
+      border: 1px solid var(--line);
+      border-radius: .85rem;
+      background: var(--card);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 38rem; }
+    th, td { text-align: left; vertical-align: top; padding: .8rem .9rem; border-bottom: 1px solid var(--line-soft); }
+    th {
+      font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--muted); font-weight: 600; background: rgba(255,255,255,.03);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: 0; }
+    .prio {
+      display: inline-block; font-size: .7rem; font-weight: 600;
+      letter-spacing: .04em; text-transform: uppercase;
+      padding: .15rem .45rem; border-radius: 999px;
+      background: rgba(255,255,255,.06); color: var(--muted); white-space: nowrap;
+    }
+    .prio.alta { background: var(--primary-soft); color: #c4b5fd; }
+    .prio.media { background: rgba(37,99,235,.15); color: #93c5fd; }
+    .prio.baja { background: rgba(255,255,255,.06); color: #a1a1aa; }
+    .funnel { display: grid; gap: .75rem; margin: 1.1rem 0 1.3rem; }
+    .tier {
+      background: var(--bg-2); border: 1px solid var(--line);
+      border-radius: .85rem; padding: 1.05rem 1.1rem;
+    }
+    .tier .label {
+      font-size: .7rem; letter-spacing: .1em; text-transform: uppercase;
+      color: var(--primary); font-weight: 600; margin: 0 0 .3rem;
+    }
+    .tier h3 { margin: 0 0 .35rem; }
+    .tier p { margin: 0; color: #d4d4d8; font-size: .95rem; }
+    .order { counter-reset: paso; list-style: none; padding: 0; margin: 1rem 0 1.3rem; }
+    .order li {
+      display: grid; grid-template-columns: 2.2rem 1fr; gap: .85rem;
+      margin: 0 0 1rem; padding: 0;
+    }
+    .order li::before {
+      counter-increment: paso; content: counter(paso);
+      width: 2.2rem; height: 2.2rem; border-radius: .5rem;
+      background: var(--primary); color: #fff;
+      font-family: var(--serif); font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .order h3 { margin: .1rem 0 .25rem; }
+    .theme {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: .85rem; padding: 1.05rem 1.1rem; margin: 0 0 .85rem;
+    }
+    .theme .meta { color: var(--muted); font-size: .86rem; margin-bottom: .45rem; }
+    form.obs {
+      background: var(--bg-2); border: 1px solid var(--line);
+      border-radius: 1rem; padding: 1.2rem 1.15rem 1.3rem;
+    }
+    label { display: block; font-size: .82rem; font-weight: 600; margin: 0 0 .3rem; }
+    input[type="text"], input[type="email"], textarea {
+      width: 100%; margin: 0 0 1rem; padding: .7rem .8rem;
+      background: #05010a; color: #fff;
+      border: 1px solid var(--line); border-radius: var(--radius);
+      font-family: inherit; font-size: 1rem;
+    }
+    input:focus, textarea:focus {
+      outline: 2px solid var(--primary); outline-offset: 1px; border-color: var(--primary);
+    }
+    textarea { min-height: 8rem; resize: vertical; }
+    button[type="submit"] {
+      appearance: none; border: 0; cursor: pointer;
+      background: var(--primary); color: #fff;
+      font-family: inherit; font-weight: 600; font-size: .95rem;
+      padding: .75rem 1.15rem; border-radius: var(--radius);
+    }
+    button[type="submit"]:hover { filter: brightness(1.08); }
+    .honeypot { position: absolute; left: -9999px; opacity: 0; height: 0; }
+    footer {
+      border-top: 1px solid var(--line-soft);
+      padding: 1.6rem 1.25rem 2.4rem;
+      color: var(--muted); font-size: .86rem;
+    }
+    footer .brand { margin-bottom: .85rem; }
+    @media (min-width: 720px) {
+      .hero, main, footer { padding-left: 1.75rem; padding-right: 1.75rem; }
+      header.nav .inner { padding: 0 1.75rem; }
+      .kpis { grid-template-columns: repeat(4, 1fr); }
+      .comments { grid-template-columns: 1fr 1fr; }
+      .funnel { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    @media print {
+      header.nav { position: static; background: #fff; }
+      body, .hero, .kpi, .theme, .tk, .tier, form.obs { background: #fff; color: #111; }
+      .wordmark, h1, h2, h3, .kpi b { color: #111; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="inner">
+      <a class="brand" href="#top" id="top">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3C12 3 7.5 7.5 7.5 14C7.5 16 9 18.5 9 18.5L10.5 21H13.5L15 18.5C15 18.5 16.5 16 16.5 14C16.5 7.5 12 3 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M12 13.5V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M9.5 11H7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M16.5 11H14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M7.5 14C5.5 15 4 17 4 17L9 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16.5 14C18.5 15 20 17 20 17L15 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="wordmark">Founder Hub</span>
+      </a>
+      <span class="nav-meta">Investigación de audiencia</span>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="inner">
+      <p class="kicker">Informe de mercado</p>
+      <h1>Andrea Ayahuasca — Análisis de audiencia TikTok y estrategia de lanzamiento</h1>
+      <p class="lede">No se promociona el curso por su título. Se habla de lo que la audiencia ya pide —el dolor, la pregunta, el gancho— y el taller grabado es el vehículo que responde.</p>
+      <p class="date">Founder Hub · 27 de noviembre de 2026 · hora de Lima (UTC−5)</p>
+      <div class="kpis" aria-label="Métricas destacadas">
+        <div class="kpi"><b>53</b><span>Videos analizados (últimos 30 días)</span></div>
+        <div class="kpi"><b>3.370</b><span>Videos totales en el perfil</span></div>
+        <div class="kpi"><b>592</b><span>Comentarios revisados</span></div>
+        <div class="kpi"><b>16</b><span>Videos leídos a fondo</span></div>
+      </div>
+      <nav class="toc" aria-label="Contenido">
+        <a href="#metodologia">Metodología</a>
+        <a href="#hallazgos">Hallazgos</a>
+        <a href="#grafica">Top 10 en gráfica</a>
+        <a href="#comentarios">Comentarios</a>
+        <a href="#lanzamiento">Orden de lanzamiento</a>
+        <a href="#talleres">Los 9 talleres</a>
+        <a href="#temas">Detalle de temas</a>
+        <a href="#observaciones">Observaciones del cliente</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section id="metodologia">
+      <h2>Metodología</h2>
+      <p>El análisis se limita de forma exclusiva a videos publicados en los últimos 30 días: del 28 de octubre al 27 de noviembre de 2026. No se usa ni se muestra contenido anterior. De los 3.370 videos del perfil, 53 caen en esa ventana. Se midieron vistas, «me gusta», comentarios, compartidos y guardados. El engagement se calcula como (me gusta + comentarios + compartidos + guardados) / vistas. Los 16 videos con más tracción se leyeron a fondo a partir de 592 comentarios, clasificados por tema.</p>
+      <p class="note">Límites: 43 de los 53 videos no tienen caption y no hay transcripción de audio, así que el tema de varias piezas se infiere de los comentarios. La clasificación es aproximada. No se incluyen lives. Las citas son anónimas: no se publican nombres ni usuarios de seguidores, ni enlaces a videos.</p>
+    </section>
+
+    <section id="hallazgos">
+      <h2>Hallazgos</h2>
+      <div class="callout">
+        <strong>Tema estrella:</strong> «la niña buena y la herencia de mamá y papá», con variaciones que ya aparecen en la conversación: poner límites, dejar de complacer y reconciliarse —o no— con la figura materna, sin forzar el perdón. El mensaje de apertura no es el nombre del taller; es esa pregunta.
+      </div>
+      <p>El video más visto del mes trata de honrar a papá y mamá. Se publicó el 8 de noviembre, dura 5 minutos 28 segundos y no lleva caption. Cifras públicas: 75,4 mil vistas; 224 comentarios en total, de los cuales 117 pertenecen al debate de honrar y perdonar (sin reconciliarse a la fuerza); 616 guardados; 370 compartidos; 2.646 «me gusta»; engagement del 5,1%.</p>
+      <p>En paralelo, un video de 55 segundos del 11 de noviembre, con el caption «Modificar tu identidad es la salida», llegó a 36,8 mil vistas y un engagement del 7,0%. Ahí la audiencia se identifica con dejar de ser «la niña buena», pedir equilibrio entre dar y recibir, y preguntar cómo se hace.</p>
+      <p>La demanda de acceso presencial es la más numerosa en comentarios: entre 198 y 235 de los 592 leídos (198 piden información, precio o inscripción a retiros, eventos y constelaciones; 37 preguntan dónde, cuándo y en qué ciudad, o si es presencial o virtual). Esa demanda no la cubre un taller grabado: apunta a Magnética, a una lista de espera por ciudad y a la conferencia del 23 de enero. La señal de compra de bajo ticket aparece en la promo 2×39 del 24 de noviembre, con 36 comentarios pidiendo el pack o preguntando dónde se paga.</p>
+    </section>
+
+    <section id="grafica">
+      <h2>Top 10 de temas que pide la audiencia</h2>
+      <p>Número de comentarios, sobre 592 leídos en los 16 videos top. El volumen no es lo único que importa: el tema de honrar a los padres concentra el mayor alcance, y el de identidad tiene el mejor engagement entre las piezas de contenido (no promo).</p>
+      <div class="bars" role="img" aria-label="Gráfica de barras del top 10 de temas por número de comentarios">
+        <div class="bar-row"><div class="bar-label"><b>Info, precio e inscripción a eventos</b><span>198</span></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Perdón y honrar a papá y mamá</b><span>117</span></div><div class="bar-track"><div class="bar-fill" style="width:59%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Dónde, cuándo y en mi ciudad</b><span>37</span></div><div class="bar-track"><div class="bar-fill" style="width:19%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Promo 2×39: quiero y dónde se paga</b><span>36</span></div><div class="bar-track"><div class="bar-fill" style="width:18%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Consultas sobre ceremonias y plantas</b><span>16</span></div><div class="bar-track"><div class="bar-fill" style="width:8%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Identidad: dejar de ser la niña buena</b><span>15</span></div><div class="bar-track"><div class="bar-fill" style="width:8%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Propósito, referentes y expansión</b><span>4</span></div><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Conferencia del 23 de enero y Magnética</b><span>4</span></div><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>¿Aplica a hombres?</b><span>3</span></div><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><b>Testimonios y prueba social</b><span>2</span></div><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div></div>
+      </div>
+    </section>
+
+    <section id="comentarios">
+      <h2>Lo que escribe la audiencia</h2>
+      <p>Recreaciones anónimas del tono de los comentarios, a partir de citas textuales. El gancho de cada video debería sonar como estas frases, no como el título del curso.</p>
+      <div class="comments">
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en el video de honrar a papá y mamá</span></div>
+              <p>HONRAR A TU PADRE Y A TU MADRE, AHI ENCIERRA TODO. AMAR, PERDONAR, NO JUZGAR ETC.</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 70</span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo debate</span></div>
+              <p>¿ COMO PUEDO HONRAR SI NO PERDONO ?</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#1e3a32;color:#6ee7b7"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo debate</span></div>
+              <p>Perdonar siempre. No confundir perdonar con reconciliarte. Puede tomar tiempo, es un proceso dependiendo del daño.</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 14</span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#3b1d3a;color:#f0abfc"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en «Modificar tu identidad es la salida»</span></div>
+              <p>Decretado...dejaré de ser la dulce y buena gente que soporto de todo.</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 37</span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo video de identidad</span></div>
+              <p>cómo se puede dejar de ser la niña buena?</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en el mismo video de identidad</span></div>
+              <p>Encontrar el equilibrio entre dar y recibir.</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 23</span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#3a2a12;color:#fcd34d"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en una promo de evento</span></div>
+              <p>ME PODRIAS INDICAR LOS PRECIOS</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 2</span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en una promo de evento</span></div>
+              <p>Cuando en Abancay</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#1e3a32;color:#6ee7b7"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en la promo de talleres 2×39</span></div>
+              <p>quiero 2 x 39</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#3b1d3a;color:#f0abfc"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en la promo de talleres 2×39</span></div>
+              <p>A donde hay que pagar</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true" style="background:#1f2a4a;color:#93c5fd"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">en el anuncio de la conferencia</span></div>
+              <p>Felicidades Andrea, donde será la conferencia el 23 de enero ?</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg></span></div>
+        </article>
+        <article class="tk">
+          <div class="tk-top">
+            <div class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M5 19c1.2-3.2 3.4-5 7-5s5.8 1.8 7 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div>
+              <div class="tk-who"><b>Seguidora</b><span class="time">testimonio de un taller</span></div>
+              <p>Recomendadisimo!!!!! Yo ya lo llevé y wow con toda la estructura que trabajé a partir de alli me está transformando la vida!!!!!</p>
+            </div>
+          </div>
+          <div class="tk-foot"><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-9.5-8.2C.8 9 2.2 5.8 5.4 5.3 7.4 5 9 6 12 8.5 15 6 16.6 5 18.6 5.3c3.2.5 4.6 3.7 2.9 6.5C19 15.6 12 20 12 20z" stroke="currentColor" stroke-width="1.6"/></svg> 6</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="lanzamiento">
+      <h2>Orden de lanzamiento recomendado</h2>
+      <p>El hook sale del dolor que ya está en los comentarios. El curso es el vehículo, no el titular. El bundle 2×39, que ya genera «quiero» y «dónde se paga», es la oferta de entrada.</p>
+      <ol class="order">
+        <li>
+          <div>
+            <h3>ADN de mamá</h3>
+            <p>Se lanza primero. El mensaje no es el título del taller; es «¿cómo honro a mi mamá si no la perdono?» y «honrar sin reconciliarte a la fuerza». Es el video de mayor alcance del mes (75,4 mil vistas, 117 comentarios en ese debate).</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Autoconcepto y autosabotaje</h3>
+            <p>Segundo paso, en bundle 2×39 con el anterior. El mensaje es «dejar de ser la niña buena», poner límites y dejar de complacer. El video «Modificar tu identidad es la salida» tuvo 36,8 mil vistas y un engagement del 7,0%.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>YO MANIFIESTO</h3>
+            <p>Tercer taller de la secuencia de identidad: sostener el cambio, no solo desearlo. Se apoya en comentarios del tipo «Decretado… dejaré de ser la dulce y buena gente». No se promociona como un título abstracto de manifestación; se promociona como la estructura interna que sostiene el nuevo yo.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>El resto, según lo que pide la audiencia</h3>
+            <p>Después: El precio que me quieran (límites, dar y recibir); De la intención a la acción (propósito, referentes y la conferencia del 23 de enero); y, más adelante o solo como contenido, Dinero y yo, El dolor mi maestro (a validar), Energía femenina y masculina y La frecuencia de la coherencia, que casi no aparecen en los comentarios de este mes.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="funnel">
+        <div class="tier">
+          <p class="label">Bajo</p>
+          <h3>Talleres grabados</h3>
+          <p>ADN de mamá a S/39 como primera compra. Luego Autoconcepto y autosabotaje y YO MANIFIESTO en el bundle 2×39. Landing más área de miembros.</p>
+        </div>
+        <div class="tier">
+          <p class="label">Medio</p>
+          <h3>Área de miembros</h3>
+          <p>Los 9 talleres, comunidad y una sesión en vivo al mes, para quien ya entró por el pack.</p>
+        </div>
+        <div class="tier">
+          <p class="label">Alto</p>
+          <h3>Magnética y conferencia</h3>
+          <p>Lista de espera para Magnética y para la conferencia del 23 de enero, alimentada desde TikTok y desde los talleres. El precio de Magnética queda por confirmar con Andrea.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="talleres">
+      <h2>Los 9 talleres frente a la demanda de TikTok</h2>
+      <p>Comparación de los talleres del correo «TALLERES ILUMINA 2026» con lo que pidió y conversó la audiencia en los últimos 30 días.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Taller</th>
+              <th>Qué pedir en el hook (no el título)</th>
+              <th>Evidencia en el mes</th>
+              <th>Prioridad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ADN de mamá</td>
+              <td>Honrar a la madre y al padre sin forzar el perdón; el vínculo interno frente a la relación.</td>
+              <td>Video más visto del mes (75,4 mil vistas; 117 comentarios de ese debate).</td>
+              <td><span class="prio alta">1. Primero</span></td>
+            </tr>
+            <tr>
+              <td>Autoconcepto y autosabotaje</td>
+              <td>Dejar de ser «la niña buena», poner límites, dejar de complacer.</td>
+              <td>«Modificar tu identidad es la salida» (36,8 mil vistas, 7,0% de engagement) y chica mala frente a chica buena (20 mil vistas, 8,3%).</td>
+              <td><span class="prio alta">2. Bundle 2×39</span></td>
+            </tr>
+            <tr>
+              <td>YO MANIFIESTO</td>
+              <td>Sostener la nueva identidad; «decretado» como decisión, no como ritual.</td>
+              <td>Comentarios de identificación en los videos de identidad.</td>
+              <td><span class="prio alta">3. Siguiente</span></td>
+            </tr>
+            <tr>
+              <td>El precio que me quieran</td>
+              <td>Equilibrio entre dar y recibir; dejar de rebajarse.</td>
+              <td>Aparece de forma indirecta. No hay un video del mes que lo nombre.</td>
+              <td><span class="prio media">4. Complemento</span></td>
+            </tr>
+            <tr>
+              <td>De la intención a la acción</td>
+              <td>Propósito, referentes, «mi lugar de expansión», el primer paso en 24 horas.</td>
+              <td>Pocos comentarios (4); el anuncio de la conferencia del 23 de enero tuvo 7,2 mil vistas y 8,8% de engagement.</td>
+              <td><span class="prio media">5. Alternativo</span></td>
+            </tr>
+            <tr>
+              <td>Dinero y yo</td>
+              <td>La historia interna con el dinero (útil para clips de autoridad, no como apertura).</td>
+              <td>Casi no aparece en los 592 comentarios de este mes.</td>
+              <td><span class="prio baja">Más adelante</span></td>
+            </tr>
+            <tr>
+              <td>El dolor mi maestro</td>
+              <td>Soltar el sufrimiento (hipótesis; hay que validar el tema con un caption claro).</td>
+              <td>Video del 4 de noviembre, sin caption: 23,5 mil vistas y 19,2% de engagement, el más alto del mes. El tema se infiere.</td>
+              <td><span class="prio baja">Validar antes</span></td>
+            </tr>
+            <tr>
+              <td>Energía femenina y masculina</td>
+              <td>No hay un dolor claro en comentarios; solo preguntan si aplica a hombres.</td>
+              <td>Tres comentarios del tipo «¿aplica a hombres también?».</td>
+              <td><span class="prio baja">No liderar</span></td>
+            </tr>
+            <tr>
+              <td>La frecuencia de la coherencia</td>
+              <td>Sin demanda visible en esta ventana.</td>
+              <td>Sin evidencia en los comentarios del mes.</td>
+              <td><span class="prio baja">Más adelante</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="temas">
+      <h2>Detalle del top 10, con origen de cada tema</h2>
+      <p>Los videos se describen por título o descripción. No se incluyen enlaces.</p>
+
+      <article class="theme">
+        <h3>1. Información, precio e inscripción a eventos</h3>
+        <p class="meta">198 comentarios · Prioridad alta · No encaja con un taller grabado; sí con Magnética, retiros y lista de espera</p>
+        <p>Citas: «ME PODRIAS INDICAR LOS PRECIOS» · «cómo me inscribo?» · «recién veo este video, me anoto para febrero.»</p>
+        <p class="note">Origen: publicación del 9 de noviembre (unos 2 minutos, sin caption, 24,4 mil vistas) sobre un evento o constelaciones; publicación del 17 de noviembre (unos 3 minutos 40 segundos, sin caption, 49,4 mil vistas) de retiro o ceremonia, la de más compartidos del mes (615); publicación del 14 de noviembre (unos 2 minutos, sin caption, 9,1 mil vistas), otra promo de evento.</p>
+      </article>
+      <article class="theme">
+        <h3>2. Perdón y honrar a papá y mamá, sin reconciliarte a la fuerza</h3>
+        <p class="meta">117 comentarios · Prioridad alta · Vehículo: ADN de mamá</p>
+        <p>Citas: «HONRAR A TU PADRE Y A TU MADRE, AHI ENCIERRA TODO» · «¿ COMO PUEDO HONRAR SI NO PERDONO ?» · «No confundir perdonar con reconciliarte.»</p>
+        <p class="note">Origen: pieza del 8 de noviembre sobre honrar a padre y madre (el debate de los «7 mandamientos»), 5 minutos 28 segundos, sin caption; 75,4 mil vistas, 224 comentarios en total y 616 guardados. Conviene validar el tema con tres o cuatro videos nuevos antes de invertir en anuncios: hoy la evidencia sale de una sola pieza.</p>
+      </article>
+      <article class="theme">
+        <h3>3. Dónde, cuándo y en mi ciudad</h3>
+        <p class="meta">37 comentarios · Prioridad media · Eventos itinerantes o transmisión en vivo</p>
+        <p>Citas: «Cuando en Abancay» · «es presencial o virtual» · «el domingo 06 son las elecciones regionales en Arequipa»</p>
+        <p class="note">Origen: las mismas promociones de evento del 17 y el 9 de noviembre, con menciones a Cusco, Tacna y Chiclayo en otras piezas del mes.</p>
+      </article>
+      <article class="theme">
+        <h3>4. Promo 2×39: quiero y dónde se paga</h3>
+        <p class="meta">36 comentarios · Prioridad media · Vehículo: los talleres grabados a S/39</p>
+        <p>Citas: «quiero 2 x 39» · «A donde hay que pagar»</p>
+        <p class="note">Origen: promoción del 24 de noviembre de talleres virtuales 2×39, unos 3 minutos, sin caption; 4,2 mil vistas, 38 comentarios y 9,0% de engagement. Es la señal más clara de compra de bajo ticket por comentario.</p>
+      </article>
+      <article class="theme">
+        <h3>5. Consultas sobre ceremonias y plantas</h3>
+        <p class="meta">16 comentarios · Prioridad baja para el lanzamiento de cursos · Marca aparte</p>
+        <p>Una parte de la audiencia escribe para preguntar por ceremonias o plantas. Ese interés no se cubre con los 9 talleres grabados de desarrollo personal y no debe mezclarse con la oferta que se lanza en la landing y el área de miembros. En este informe no se reproducen esas consultas ni se emite ninguna indicación al respecto.</p>
+        <p class="note">Aparecen sobre todo en publicaciones de retiro o evento, no en los videos de identidad o de familia que se recomienda potenciar.</p>
+      </article>
+      <article class="theme">
+        <h3>6. Identidad: dejar de ser la niña buena, poner límites, dar y recibir</h3>
+        <p class="meta">15 comentarios · Prioridad alta · Vehículo: Autoconcepto y autosabotaje, y YO MANIFIESTO</p>
+        <p>Citas: «Decretado...dejaré de ser la dulce y buena gente que soporto de todo.» · «cómo se puede dejar de ser la niña buena?» · «Encontrar el equilibrio entre dar y recibir.»</p>
+        <p class="note">Origen: «Modificar tu identidad es la salida», del 11 de noviembre, 55 segundos, 36,8 mil vistas; y una pieza del 6 de noviembre sobre chica mala frente a chica buena, unos 3 minutos 18 segundos, sin caption, 20 mil vistas y 8,3% de engagement.</p>
+      </article>
+      <article class="theme">
+        <h3>7. Propósito, referentes y lugar de expansión</h3>
+        <p class="meta">4 comentarios · Prioridad baja-media · Vehículo: De la intención a la acción</p>
+        <p>Citas: «Andrea estoy en ese punto, me estoy preguntando donde es mi lugar de expansión y mis referentes» · «Yo quiero aprender a tener referentes»</p>
+        <p class="note">Origen: anuncio del 18 de noviembre de la conferencia del 23 de enero (2 minutos, sin caption, 7,2 mil vistas, 8,8% de engagement); y una pieza del 1 de noviembre sobre roles familiares («hija salvadora») y sensación de vida sin rumbo, unos 3 minutos 36 segundos, sin caption, 15 mil vistas.</p>
+      </article>
+      <article class="theme">
+        <h3>8. Conferencia del 23 de enero y Magnética</h3>
+        <p class="meta">4 comentarios · Prioridad media para el posicionamiento como conferencista</p>
+        <p>Citas: «Felicidades Andrea, donde será la conferencia el 23 de enero ?» · «He ido a sus conferencias excelente conferencia» · «Magnética ffue lo máximo»</p>
+        <p class="note">Origen: anuncio del 18 de noviembre de la conferencia; y una pieza del 28 de octubre (unos 3 minutos 27 segundos, sin caption, 23,8 mil vistas y 14,1% de engagement) que funciona como recap o promo de Magnética o de un retiro.</p>
+      </article>
+      <article class="theme">
+        <h3>9. Formato y audiencia: ¿aplica a hombres?</h3>
+        <p class="meta">3 comentarios · Prioridad baja</p>
+        <p>Citas: «aplica a hombres tambien?» · «Para hombres también?»</p>
+        <p class="note">Origen: la promo de evento del 9 de noviembre y «Modificar tu identidad es la salida», del 11 de noviembre. No hay evidencia suficiente para liderar con Energía femenina y masculina.</p>
+      </article>
+      <article class="theme">
+        <h3>10. Testimonios y prueba social</h3>
+        <p class="meta">2 comentarios · Prioridad baja en volumen, útil para la landing</p>
+        <p>Cita: «Recomendadisimo!!!!! Yo ya lo llevé y wow con toda la estructura que trabajé a partir de alli me está transformando la vida!!!!!»</p>
+        <p class="note">Origen: «Una vida sin hijos! También es vida!», del 4 de noviembre, 35 segundos, 15,1 mil vistas; y la pieza del 1 de noviembre sobre roles familiares.</p>
+      </article>
+    </section>
+
+    <section id="observaciones">
+      <h2>Observaciones del cliente</h2>
+      <p>Si hay un matiz, una corrección o un cambio de orden de lanzamiento, este formulario lo envía al equipo de Founder Hub.</p>
+      <form class="obs" action="https://formsubmit.co/elijoconocimiento@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Observaciones — Informe Andrea Ayahuasca">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre">
+        <label for="correo">Correo</label>
+        <input id="correo" name="correo" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
+        <label for="mensaje">Comentarios o correcciones sobre la investigación y el orden de lanzamiento</label>
+        <textarea id="mensaje" name="mensaje" required placeholder="Escribe aquí tus observaciones"></textarea>
+        <button type="submit">Enviar observaciones</button>
+      </form>
+      <p class="note">El envío usa FormSubmit, un servicio externo, y apunta a elijoconocimiento@gmail.com. No se hizo un envío de prueba desde esta página. La primera vez, FormSubmit suele mandar un correo de confirmación a esa bandeja: hay que aceptar el enlace para que los mensajes siguientes lleguen. Si ese paso no se completa, el formulario no entrega nada.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <div class="brand">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3C12 3 7.5 7.5 7.5 14C7.5 16 9 18.5 9 18.5L10.5 21H13.5L15 18.5C15 18.5 16.5 16 16.5 14C16.5 7.5 12 3 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M12 13.5V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M9.5 11H7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M16.5 11H14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M7.5 14C5.5 15 4 17 4 17L9 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16.5 14C18.5 15 20 17 20 17L15 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="wordmark">Founder Hub</span>
+      </div>
+      <p>Informe del 27 de noviembre de 2026, elaborado a partir de datos públicos de TikTok. Destino previsto: investigacionandrea.founderhub.club. Las citas se anonimizaron y no se incluyen enlaces a videos. El ancla de S/39 y la promo 2×39 salen de las campañas de Andrea; el precio de Magnética queda pendiente de confirmación.</p>
+    </div>
+  </footer>
+</body>
+</html>
